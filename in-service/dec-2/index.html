@@ -3,61 +3,39 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Integration Day 3 · Skills for Success | Brooklin Co-op</title>
-<meta name="description" content="December 2 integration day: Skills for Success, résumé bullets and references, then the launch of the co-op summative presentation.">
+<title>Integration Day 3 · Today | Brooklin Co-op</title>
+<meta name="description" content="December 2 integration day: pick your 3 skills, write résumé lines, start your final presentation.">
 <link rel="stylesheet" href="/brooklin-coop/style.css">
 <script src="/brooklin-coop/app.js" defer></script>
 <script src="lesson.js" defer></script>
 <style>
-textarea{display:block;width:100%;padding:14px;font:inherit;line-height:1.5;border:1px solid #64838d;border-radius:8px;margin:8px 0 24px;resize:vertical}
-textarea::placeholder{color:#6b6f73}
-label[for]{font-weight:700;display:block;margin-top:22px}
-.task-list{list-style:none;padding:0!important}.task-list input{accent-color:#00677c;margin-right:10px;width:18px;height:18px;vertical-align:-3px}
-.lesson section h3{margin-top:24px}button{margin-bottom:8px}.small{margin-top:8px}
-.lesson{min-width:0}
-.progress-panel{position:sticky;top:0;z-index:10;background:#f5f6f7f5;border:1px solid #c4d7dc;border-radius:8px;padding:12px 18px;margin-bottom:24px;backdrop-filter:blur(6px)}
-.progress-panel label{display:inline;margin-right:12px}.progress-panel progress{width:180px;max-width:100%;accent-color:#006d89}.progress-panel .small{margin:4px 0 0}#progress-text{margin-left:10px}
-.side{position:sticky;top:125px}
-.side .eyebrow{display:block;margin:18px 0 4px}
-.step-complete{border-top:1px solid #d6d8db;padding-top:15px;margin-top:24px}.step-complete input{accent-color:#006d89;margin-right:10px;width:18px;height:18px;vertical-align:-3px}
-html{scroll-padding-top:135px}
-.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
-.skill{border:1px solid #d6d8db;border-radius:10px;padding:14px 16px;background:#fafbfc}
-.skill h3{font-size:18px;margin:0 0 6px!important;letter-spacing:-.02em}
-.skill p{font-size:15px;margin:0}
-.skill .eg{color:#56585b;font-size:14px;margin-top:8px}
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:12px 0}
-.pair details{margin:0;background:#fff}
-.part-banner{background:#231f20;color:#fff;border-radius:12px;padding:22px 28px;margin:0 0 24px}
-.part-banner .eyebrow{color:#ffdf67}
-.part-banner h2{color:#fff;margin:6px 0 6px}
-.part-banner p{color:#e7edf0;margin:0}
-.verbs{font-size:15px;color:#35424a}
-/* Plain-language scaffolds: the task first, in a box that looks the same in every step. */
-.do{background:#fff8dc;border:1px solid #e3c766;border-left:6px solid #bb9000;border-radius:8px;padding:18px 22px 10px;margin:0 0 24px}
-.lesson .do h3{font-size:19px;letter-spacing:-.01em;margin:0 0 10px}
-.do ol,.do ul{margin:0 0 10px}
-.do li{margin-bottom:8px}
-.today{background:#fff;border:2px solid #00758e;border-radius:12px;padding:26px 28px;margin:0 0 28px}
-.today h2{margin-bottom:10px}
-.today .one-place{font-size:19px;background:#e9f7fb;border-left:4px solid #009ac1;padding:12px 16px;margin:0 0 18px}
-.today ol{padding-left:0;margin:0 0 18px;list-style:none;counter-reset:s}
-.today li{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid #e3e6e8}
-.today li.step::before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:#231f20;color:#fff;font-weight:700;font-size:15px;display:grid;place-items:center}
-.today li .t{margin-left:auto;font-size:14px;color:#56585b;white-space:nowrap;padding-left:10px}
-.today li.part{border:0;padding:14px 0 2px;font-weight:700;font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:#00677c}
-.today li.brk{color:#56585b;font-style:italic;padding-left:42px}
-.words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;padding:0!important;list-style:none;margin:10px 0 0}
-.words li{margin:0}
-.frame{font-family:inherit;background:#f2f5f7;border:1px dashed #8fa3aa;border-radius:8px;padding:12px 16px;margin:10px 0 18px}
-.frame p{margin:0 0 6px}.frame p:last-child{margin:0}
-table.eg-table{border-collapse:collapse;width:100%;margin:10px 0 18px;font-size:16px}
-.eg-table th,.eg-table td{border:1px solid #c9cfd3;padding:10px 12px;text-align:left;vertical-align:top}
-.eg-table th{background:#eef3f5}
-details.backup-box{background:#fafbfc}
-@media print{textarea{height:140px}.side{display:none}.progress-panel,#clear-draft,#clear-confirm{display:none}details{display:block}}
-@media(max-width:800px){.side{position:static}.side .eyebrow{display:none}.progress-panel{font-size:14px}.progress-panel progress{width:110px}html{scroll-padding-top:150px}.skills,.pair,.words{grid-template-columns:1fr}.today{padding:20px 18px}}
-@media(min-width:801px) and (max-width:1050px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}}
+main{max-width:860px}
+.hero h1{font-size:clamp(48px,9vw,84px);margin:8px 0 10px;color:#00677c}
+.rule{font-size:22px;font-weight:700;background:#e6f4f8;border-left:6px solid #009ac1;border-radius:6px;padding:14px 18px;margin:0 0 14px}
+.bar{position:sticky;top:0;z-index:10;background:#f5f6f7f2;padding:10px 0;margin:0 0 10px;font-size:17px;font-weight:600;display:flex;gap:12px;align-items:center}
+.bar progress{width:200px;max-width:45%;accent-color:#006d89;height:14px}
+.part{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#00677c;margin:28px 0 10px}
+.brk{font-size:18px;color:#666;font-style:italic;margin:22px 0 0}
+.step{background:#fff;border:2px solid #d6d8db;border-radius:14px;padding:20px 22px;margin:0 0 14px}
+.step h2{display:flex;align-items:center;gap:14px;font-size:30px;margin:0 0 12px;letter-spacing:-.03em}
+.step h2 .n{flex:none;width:44px;height:44px;border-radius:50%;background:#231f20;color:#fff;display:grid;place-items:center;font-size:22px;letter-spacing:0}
+.step p{font-size:19px;margin:0 0 12px}
+.done{display:inline-flex;align-items:center;gap:10px;font-size:18px;font-weight:600;border-top:1px solid #e3e6e8;padding-top:12px;margin-top:6px;width:100%;cursor:pointer}
+.done input{width:24px;height:24px;accent-color:#006d89}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px}
+.skills div{border:2px solid #00677c;border-radius:10px;padding:8px 12px;font-size:15px;color:#444}
+.skills b{display:block;font-size:19px;color:#111}
+.formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:22px;font-weight:700;margin:0 0 8px}
+.formula span{border:3px solid #111;border-radius:8px;padding:4px 12px}
+.eg{font-size:18px;color:#333}
+.bubble{border:3px solid #111;border-radius:18px;padding:10px 16px;font-size:19px;margin:0 0 12px;max-width:520px}
+.due{border:3px solid #bb9000;background:#fff6cc;border-radius:12px;padding:12px 16px;font-size:22px;font-weight:700;margin:0 0 12px}
+.due small{display:block;font-size:16px;font-weight:400}
+details.backup{margin-top:34px;background:#fff}
+details.backup textarea{display:block;width:100%;padding:12px;font:inherit;border:1px solid #64838d;border-radius:8px;margin:6px 0 18px}
+details.backup label[for]{font-weight:700;display:block;margin-top:14px}
+@media(max-width:640px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.step h2{font-size:25px}.rule{font-size:19px}}
+@media print{.bar,details.backup{display:none}}
 </style>
 </head>
 <body>
@@ -67,325 +45,118 @@ details.backup-box{background:#fafbfc}
 <main id="main">
 
 <div class="hero">
-<div class="eyebrow">Wednesday, December 2, 2026 · BHS library · 2 periods</div>
-<h1>Integration Day 3:<br>Skills for Success.</h1>
-<p class="intro">Today you name your best work skills, write them for a résumé, then start your final presentation.</p>
+<div class="eyebrow">Dec 2 · Integration Day 3</div>
+<h1>TODAY</h1>
 </div>
+<p class="rule">Write in your Google Doc. Click Turn in.</p>
+<p><a class="button" href="https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all" target="_blank" rel="noopener">Open Classroom ↗</a></p>
 
-<div class="today" id="today">
-<h2>Today, step by step.</h2>
-<p class="one-place"><strong>Write all your answers in your Google Doc from Classroom.</strong> When you finish, click <strong>Turn in</strong>.</p>
-<ol>
-<li class="part">Part 1 · First period</li>
-<li class="step"><a href="#start">Open Classroom and your workbook.</a><span class="t">10 min</span></li>
-<li class="step"><a href="#desk">Check your hours and logs in Co-op Desk.</a><span class="t">10 min</span></li>
-<li class="step"><a href="#skills">Pick your 3 best skills. Write what you did for each.</a><span class="t">25 min</span></li>
-<li class="step"><a href="#resume">Write your résumé bullets and your reference plan.</a><span class="t">20 min</span></li>
-<li class="step"><a href="#peer">Swap with a partner. Fix one thing. Turn in your workbook.</a><span class="t">10 min</span></li>
-<li class="brk">Break</li>
-<li class="part">Part 2 · Second period</li>
-<li class="step"><a href="#launch">Listen: your final presentation (due Tuesday, January 12).</a><span class="t">15 min</span></li>
-<li class="step"><a href="#work">Start your slides.</a><span class="t">50 min</span></li>
-<li class="step"><a href="#exit">Do the exit ticket. Turn it in.</a><span class="t">10 min</span></li>
-</ol>
-<p><a class="button" href="https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all" target="_blank" rel="noopener">Open Co-op Classwork ↗</a> <a class="button light" href="/brooklin-coop/summative/">Final presentation page</a></p>
-<details class="backup-box"><summary>No Google Doc? Website backup and printing</summary>
-<p>You can type in the boxes on this page instead. They save in this browser on this device only. <strong>Saving is not turning in.</strong> Download your answers and attach the file in Classroom.</p>
-<p>Blank copies: <a href="workbook.docx" download>Workbook (Word)</a> · <a href="exit-ticket.docx" download>Exit ticket (Word)</a> · <a href="workbook.txt" download>Workbook (text)</a> · <a href="exit-ticket.txt" download>Exit ticket (text)</a></p>
-<p id="draft-status" role="status" class="small">Checking draft storage…</p>
-<button class="button light" id="clear-draft" type="button">Clear my draft on this device</button>
-<div id="clear-confirm" hidden>
-<p>Clear your website answers and checked steps? This does not delete your Google Docs, slides or submitted work.</p>
-<button class="button" id="confirm-clear" type="button">Yes, clear my website draft</button>
-<button class="button light" id="cancel-clear" type="button">Keep my draft</button></div>
-</details>
-</div>
-<noscript><div class="callout">Use your Classroom Doc or the blank copies above. Website saving, progress and downloads need JavaScript.</div></noscript>
+<div class="bar" aria-label="Your progress"><label for="lesson-progress">Done:</label><progress id="lesson-progress" value="0" max="8"></progress><span id="progress-text" role="status">0 of 8</span></div>
 
-<div class="progress-panel" aria-label="Lesson progress">
-<label for="lesson-progress">Your progress</label><progress id="lesson-progress" value="0" max="8"></progress><span id="progress-text" role="status">0 of 8 steps checked</span>
-<p class="small">Tick “I finished” at the end of each step. Ticking does not turn in your work.</p>
-</div>
+<div class="part">First period</div>
 
-<div class="layout">
-<aside class="side">
-<span class="eyebrow">Part 1 · First period</span>
-<a href="#start">1. Start here</a>
-<a href="#desk">2. Hours &amp; logs</a>
-<a href="#skills">3. Your top 3 skills</a>
-<a href="#resume">4. Résumé &amp; reference</a>
-<a href="#peer">5. Partner check &amp; turn in</a>
-<span class="eyebrow">Part 2 · Second period</span>
-<a href="#launch">6. Your final presentation</a>
-<a href="#work">7. Start your slides</a>
-<a href="#exit">8. Exit ticket</a>
-</aside>
-<div class="lesson">
-
-<section id="start">
-<div class="eyebrow">Step 1 · about 10 minutes</div>
-<h2>Start here.</h2>
-<div class="do"><h3>Do this</h3>
-<ol>
-<li>Open Google Classroom. Use the <strong>Open Co-op Classwork</strong> button.</li>
-<li>Find the topic <strong>Integration Day 3</strong>.</li>
-<li>Open <strong>Integration Day 3 — Skills for Success Workbook</strong>. You will write in this Doc today.</li>
-<li>Read the words below.</li>
-</ol>
-<p><a class="button" href="https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all" target="_blank" rel="noopener">Open Co-op Classwork ↗</a></p>
-</div>
-<h3>Words you will see today</h3>
-<ul class="words">
-<li><strong>Integration day:</strong> a day back at school to think about your placement.</li>
-<li><strong>Skills for Success:</strong> 9 skills that almost every job needs.</li>
-<li><strong>Evidence:</strong> proof. Something you really did.</li>
-<li><strong>Résumé:</strong> a one-page list of your work and skills, for employers.</li>
-<li><strong>Reference:</strong> a person who tells an employer what you are like at work.</li>
-<li><strong>Summative:</strong> your big final project. Yours is a presentation on January 13.</li>
-</ul>
-<h3>Today’s goal</h3>
-<p>Name the skills I am building at placement, show proof, write them for a résumé, and start my presentation.</p>
-<h3>I can…</h3>
-<ul>
-<li>name my top 3 skills and give proof from placement for each.</li>
-<li>write a résumé bullet that starts with an action verb and has a detail.</li>
-<li>ask my supervisor to be a reference, politely and at the right time.</li>
-<li>explain what my final presentation needs, and I have started my slides.</li>
-</ul>
-<p class="step-complete"><label><input type="checkbox" data-step="start" data-draft-key="step-start">I finished: Start here</label></p>
+<section class="step" id="start">
+<h2><span class="n">1</span>Open Classroom</h2>
+<p>Open <b>Skills for Success Workbook</b>.</p>
+<label class="done"><input type="checkbox" data-step="start" data-draft-key="step-start">Done</label>
 </section>
 
-<section id="desk">
-<div class="eyebrow">Step 2 · about 10 minutes</div>
-<h2>Hours and logs.</h2>
-<div class="do"><h3>Do this</h3>
-<p><a class="button" href="https://coopdesk.ca" target="_blank" rel="noopener">Open Co-op Desk ↗</a></p>
-<ul class="task-list">
-<li><label><input type="checkbox" data-draft-key="record-1">My days and times are right, up to today.</label></li>
-<li><label><input type="checkbox" data-draft-key="record-2">Every placement day has a log. (Your logs are proof for your presentation.)</label></li>
-<li><label><input type="checkbox" data-draft-key="record-3">I checked for weekly sign-off requests.</label></li>
-<li><label><input type="checkbox" data-draft-key="record-4">Something I can’t fix? I told Mr. Westcott.</label></li>
-</ul>
-</div>
-<p class="small"><strong>Don’t</strong> add today as placement time. Today is a school day.<br>Holiday break: December 21 to January 1 (no co-op). Last co-op day: Monday, January 25.</p>
-<p class="step-complete"><label><input type="checkbox" data-step="desk" data-draft-key="step-desk">I finished: Hours &amp; logs</label></p>
+<section class="step" id="desk">
+<h2><span class="n">2</span>Check Co-op Desk</h2>
+<p>Hours right? Logs done?</p>
+<p><a class="button light" href="https://coopdesk.ca" target="_blank" rel="noopener">Open Co-op Desk ↗</a></p>
+<label class="done"><input type="checkbox" data-step="desk" data-draft-key="step-desk">Done</label>
 </section>
 
-<section id="skills" class="classroom-assignment">
-<div class="canvas-badge-row"><span class="canvas-badge assignment">Classroom assignment · Workbook</span></div>
-<div class="eyebrow">Step 3 · about 25 minutes</div>
-<h2>Your top 3 skills.</h2>
-<div class="do"><h3>Do this</h3>
-<ol>
-<li>Read the 9 skills below.</li>
-<li>Pick the <strong>3</strong> you use most at placement.</li>
-<li>In your Doc, box <strong>D1</strong>: write each skill and <strong>one thing you really did</strong>. Look at your Co-op Desk logs for ideas.</li>
-<li>Box <strong>D2</strong>: one skill you want to get better at.</li>
-</ol>
-</div>
-<p>The Government of Canada calls these the <strong>Skills for Success</strong>. Almost every job uses them.</p>
+<section class="step" id="skills">
+<h2><span class="n">3</span>Write my 3 skills</h2>
+<p>Pick 3. Write what you did. <b>(D1, D2)</b></p>
 <div class="skills">
-<article class="skill"><h3>Reading</h3><p>Understanding written information.</p><p class="eg">Manuals, labels, schedules, work orders, emails.</p></article>
-<article class="skill"><h3>Writing</h3><p>Sharing information in writing.</p><p class="eg">Logs, notes, forms, emails, signs.</p></article>
-<article class="skill"><h3>Numeracy</h3><p>Using numbers to get the job done.</p><p class="eg">Measuring, counting stock, cash, time, recipes.</p></article>
-<article class="skill"><h3>Digital</h3><p>Using technology and digital tools.</p><p class="eg">Cash registers, software, scanners, apps, tools.</p></article>
-<article class="skill"><h3>Problem solving</h3><p>Spotting problems and fixing them.</p><p class="eg">Fixing a mistake, choosing what to do first.</p></article>
-<article class="skill"><h3>Communication</h3><p>Listening, speaking and understanding.</p><p class="eg">Following instructions, talking with customers, asking questions.</p></article>
-<article class="skill"><h3>Collaboration</h3><p>Teamwork.</p><p class="eg">Helping coworkers, sharing tasks, handing off a shift.</p></article>
-<article class="skill"><h3>Adaptability</h3><p>Handling change.</p><p class="eg">A new task, a busy day, feedback, a change in plans.</p></article>
-<article class="skill"><h3>Creativity &amp; innovation</h3><p>New ideas or better ways.</p><p class="eg">A display, a faster way, a new idea.</p></article>
+<div><b>Reading</b>labels, emails</div>
+<div><b>Writing</b>notes, logs</div>
+<div><b>Numbers</b>count, cash</div>
+<div><b>Digital</b>computer, apps</div>
+<div><b>Problem solving</b>fix a mistake</div>
+<div><b>Communication</b>talk, listen</div>
+<div><b>Teamwork</b>help coworkers</div>
+<div><b>Handling change</b>new task</div>
+<div><b>New ideas</b>a better way</div>
 </div>
-<p class="small">Learn more: <a href="https://www.canada.ca/en/services/jobs/training/initiatives/skills-success.html" target="_blank" rel="noopener">Skills for Success, Government of Canada ↗</a></p>
-<h3>Say what you did</h3>
-<p>❌ “I have good communication.”<br>✅ “I explain the return policy to customers and check they understand.”</p>
-<table class="eg-table">
-<caption class="small" style="text-align:left;caption-side:top;padding-bottom:6px">D1 example. Your Doc has the same table.</caption>
-<thead><tr><th scope="col">Skill</th><th scope="col">What I did at placement (proof)</th></tr></thead>
-<tbody>
-<tr><td>Communication</td><td>I explain the return policy to customers and check they understand.</td></tr>
-<tr><td>Numeracy</td><td>I count the stock in two aisles every Monday and write down what is low.</td></tr>
-</tbody></table>
+<p class="eg">Example: <b>Communication</b> — I explain returns to customers.</p>
+<label class="done"><input type="checkbox" data-step="skills" data-draft-key="step-skills">Done</label>
+</section>
 
-<p class="small">You will put D1 on the “December 2” slide of your final presentation.</p>
-<details class="backup-box"><summary>No Google Doc? Write D1 and D2 here instead</summary>
-<label for="d1">D1. My top 3 skills, and what I did to show each</label>
-<textarea id="d1" data-kind="workbook" rows="6" maxlength="5000" placeholder="Skill 1: … What I did: …&#10;Skill 2: … What I did: …&#10;Skill 3: … What I did: …"></textarea>
+<section class="step" id="resume">
+<h2><span class="n">4</span>Write my résumé lines</h2>
+<p><b>(D3, D4)</b></p>
+<div class="formula"><span>Verb</span>+<span>What</span>+<span>Detail</span></div>
+<p class="eg">Example: Counted stock in 3 aisles every week.</p>
+<div class="bubble">Ask your supervisor: “Can you be my reference?”</div>
+<label class="done"><input type="checkbox" data-step="resume" data-draft-key="step-resume">Done</label>
+</section>
+
+<section class="step" id="peer">
+<h2><span class="n">5</span>Turn in workbook</h2>
+<p>Swap with a partner. Fix one thing. Click <b>Turn in</b>.</p>
+<label class="done"><input type="checkbox" data-step="peer" data-draft-key="step-peer">Done</label>
+</section>
+
+<p class="brk">Break</p>
+<div class="part">Second period</div>
+
+<section class="step" id="launch">
+<h2><span class="n">6</span>Listen: my final project</h2>
+<div class="due">Slides due: Tue, Jan 12<small>Present: Wed, Jan 13</small></div>
+<div class="bubble">Ask your supervisor by Dec 18: “Can I take a photo of my work for school?”</div>
+<p><a class="button light" href="/brooklin-coop/summative/">Open My Co-op Story</a></p>
+<label class="done"><input type="checkbox" data-step="launch" data-draft-key="step-launch">Done</label>
+</section>
+
+<section class="step" id="work">
+<h2><span class="n">7</span>Start my slides</h2>
+<p>Open <b>Co-op Summative — My Co-op Story</b> in Classroom.</p>
+<p><a class="button light" href="/brooklin-coop/summative/my-co-op-story-template.pptx" download>No slides? Download them</a></p>
+<label class="done"><input type="checkbox" data-step="work" data-draft-key="step-work">Done</label>
+</section>
+
+<section class="step" id="exit">
+<h2><span class="n">8</span>Exit ticket</h2>
+<p>Open <b>Exit Ticket</b>. Answer 4. Click <b>Turn in</b>.</p>
+<label class="done"><input type="checkbox" data-step="exit" data-draft-key="step-exit">Done</label>
+</section>
+
+<details class="backup"><summary>No Google Doc? Write here</summary>
+<p class="small">Saves on this device only. Download it, then attach it in Classroom.</p>
+<label for="d1">D1. My 3 skills, and what I did</label>
+<textarea id="d1" data-kind="workbook" rows="4" maxlength="5000" placeholder="1. Skill: … What I did: …"></textarea>
 <label for="d2">D2. I want to get better at:</label>
-<textarea id="d2" data-kind="workbook" rows="3" maxlength="5000"></textarea>
-</details>
-<p class="step-complete"><label><input type="checkbox" data-step="skills" data-draft-key="step-skills">I finished: Your top 3 skills</label></p>
-</section>
-
-<section id="resume" class="classroom-assignment">
-<div class="canvas-badge-row"><span class="canvas-badge assignment">Classroom assignment · Workbook</span></div>
-<div class="eyebrow">Step 4 · about 20 minutes</div>
-<h2>Résumé bullets and your reference.</h2>
-<div class="do"><h3>Do this</h3>
-<ol>
-<li>Click each weak example below to see a strong one.</li>
-<li>In box <strong>D3</strong>, write your title line. Example: <em>Co-op Student, Veterinary Clinic (Sept 2026 – Jan 2027)</em></li>
-<li>Write 2 or 3 bullets. Use the formula.</li>
-<li>Box <strong>D4</strong>: who you will ask to be your reference (their job), and when.</li>
-</ol>
-</div>
-<h3>The formula</h3>
-<div class="frame">
-<p><strong>Action verb</strong> + <strong>what you did</strong> + <strong>a detail</strong> (how much, how often, or with what).</p>
-<p><em>Counted</em> + <em>stock for three aisles</em> + <em>every week, using a handheld scanner.</em></p>
-</div>
-<div class="pair">
-<details><summary>Weak: “Helped customers.”</summary><p>“Greeted and assisted customers on busy weekend shifts, answering product questions and directing them to the right department.”</p></details>
-<details><summary>Weak: “Did inventory.”</summary><p>“Counted and recorded weekly stock for three aisles using a handheld scanner, and flagged low items for reorder.”</p></details>
-<details><summary>Weak: “Worked with kids.”</summary><p>“Led a 20-minute small-group reading activity for Grade 1 students under the teacher’s supervision.”</p></details>
-<details><summary>Weak: “Fixed cars.”</summary><p>“Completed tire rotations and oil changes under a licensed technician’s supervision, following the shop’s safety checklist.”</p></details>
-</div>
-<p class="verbs"><strong>Action verbs:</strong> assisted · assembled · built · checked · cleaned · created · delivered · greeted · handled · installed · led · maintained · operated · organized · prepared · recorded · repaired · served · set up · sorted · supported · tracked</p>
-<p class="small">Only write what you really did. If someone helped or watched you, add “under supervision”. No private details.</p>
-
-<h3>Asking for a reference</h3>
-<p>A reference is a person who tells an employer what you are like at work. Your co-op supervisor could be your first one.</p>
-<ul>
-<li><strong>Ask in person.</strong> Do it before your last day (January 25).</li>
-<li><strong>Always ask first.</strong> Never list someone without asking.</li>
-<li><strong>Ask how employers should reach them</strong>: a work email or work phone.</li>
-<li><strong>Say thank you.</strong></li>
-</ul>
-<div class="callout"><p><strong>You could say:</strong> “I’ve really liked learning here. Would you be a reference for me when I apply for jobs? What’s the best way for an employer to reach you?”</p></div>
-<p class="small">In D4, write their <strong>job</strong>, not their name. No phone numbers or emails.</p>
-<details class="backup-box"><summary>No Google Doc? Write D3 and D4 here instead</summary>
-<label for="d3">D3. My résumé title line and 2–3 bullets</label>
-<textarea id="d3" data-kind="workbook" rows="5" maxlength="5000" placeholder="Co-op Student, [type of workplace] (Sept 2026 – Jan 2027)&#10;• …&#10;• …"></textarea>
-<label for="d4">D4. My reference: who (their job) and when I will ask</label>
-<textarea id="d4" data-kind="workbook" rows="3" maxlength="5000"></textarea>
-</details>
-<p class="step-complete"><label><input type="checkbox" data-step="resume" data-draft-key="step-resume">I finished: Résumé &amp; reference</label></p>
-</section>
-
-<section id="peer">
-<div class="eyebrow">Step 5 · about 10 minutes</div>
-<h2>Partner check. Turn in.</h2>
-<div class="do"><h3>Do this</h3>
-<ol>
-<li>Swap your D3 bullets with a partner.</li>
-<li>Check each of their bullets:
-<ul class="task-list">
-<li><label><input type="checkbox" data-draft-key="peer-1">It starts with an action verb.</label></li>
-<li><label><input type="checkbox" data-draft-key="peer-2">It has a detail: how much, how often, or with what.</label></li>
-<li><label><input type="checkbox" data-draft-key="peer-3">An employer would understand it.</label></li>
-</ul></li>
-<li>Give your partner one tip. Then fix your own bullets.</li>
-<li>In Classroom, open <strong>Integration Day 3 — Skills for Success Workbook</strong> and click <strong>Turn in</strong>.</li>
-</ol>
-</div>
-<p class="small">Not finished? Finish it at home. You need D1 and D3 for your presentation.</p>
-<details class="backup-box"><summary>I wrote on the website instead</summary>
-<p><button class="button light" data-download="workbook" type="button">Download my workbook</button></p>
-<p>Attach the file to the workbook assignment in Classroom, then click Turn in.</p>
-<p role="status" data-status="workbook"></p></details>
-<div class="callout">
-<p><strong>End of Part 1.</strong> Take your break. After the break: your final presentation.</p>
-</div>
-<p class="step-complete"><label><input type="checkbox" data-step="peer" data-draft-key="step-peer">I finished: Partner check &amp; turned in</label></p>
-</section>
-
-<div class="part-banner">
-<div class="eyebrow">Part 2 · Second period</div>
-<h2>Your final presentation: My Co-op Story.</h2>
-<p>5–7 minutes. Slides due on Classroom <strong>Tuesday, January 12</strong>. You present on Wednesday, January 13.</p>
-</div>
-
-<section id="launch" class="classroom-assignment">
-<div class="canvas-badge-row"><span class="canvas-badge assignment">Classroom assignment · Summative</span></div>
-<div class="eyebrow">Step 6 · about 15 minutes</div>
-<h2>What you are making.</h2>
-<div class="do"><h3>Do this</h3>
-<ol>
-<li>Open the final presentation page. Follow along while Mr. Westcott explains it.</li>
-<li>Listen for the 3 parts of your presentation (below).</li>
-<li>Plan to ask your supervisor about photos <strong>before Friday, December 18</strong>.</li>
-</ol>
-<p><a class="button" href="/brooklin-coop/summative/">Open the final presentation page</a></p>
-</div>
-<h3>The 3 parts</h3>
-<ol>
-<li><strong>What I learned at placement:</strong> my placement, 2 skills with proof, and my first week compared with now.</li>
-<li><strong>Integration days:</strong> one slide each. October 7 (my goal), November 4 (1–2 slides from my toolkit), December 2 (today’s skills and my best résumé bullet).</li>
-<li><strong>What’s next:</strong> my next step, and advice for next year’s co-op students.</li>
-</ol>
-<div class="callout">
-<p><strong>Before Friday, December 18:</strong> ask your supervisor if you can take photos of <strong>your own work</strong>, and if they will give you one sentence of feedback.</p>
-<p><strong>You could say:</strong> “For my co-op presentation at school, could I take a photo of [something I made or set up]? It won’t show any people or private information.”</p>
-<p><strong>No photos of</strong> customers, clients, patients, children, coworkers who didn’t say yes, or private papers and screens.</p>
-</div>
-<p class="step-complete"><label><input type="checkbox" data-step="launch" data-draft-key="step-launch">I finished: What you are making</label></p>
-</section>
-
-<section id="work">
-<div class="eyebrow">Step 7 · about 50 minutes</div>
-<h2>Start your slides.</h2>
-<div class="do"><h3>Do this. Tick each one when it’s done.</h3>
-<ul class="task-list">
-<li><label><input type="checkbox" data-draft-key="build-1">In Classroom, open <strong>Co-op Summative — My Co-op Story</strong>. Your own copy of the slides is attached there.</label></li>
-<li><label><input type="checkbox" data-draft-key="build-2">Fill in the <strong>Title</strong> slide and the <strong>My placement</strong> slide. Your hours are in Co-op Desk.</label></li>
-<li><label><input type="checkbox" data-draft-key="build-3">Pick your 2 skills. Write down what proof you still need.</label></li>
-<li><label><input type="checkbox" data-draft-key="build-4"><strong>October 7 slide:</strong> copy in your goal. Find it in Classroom: <em>Integration Day 1 — Placement Reflection &amp; Next Goal</em>.</label></li>
-<li><label><input type="checkbox" data-draft-key="build-5"><strong>November 4 slide:</strong> copy in 1–2 slides from <em>Integration Day 2 — My Mental Health Toolkit</em>. (Right-click a slide → Copy. Then paste it into your new slides.)</label></li>
-<li><label><input type="checkbox" data-draft-key="build-6"><strong>December 2 slide:</strong> add your top 3 skills (D1) and your best résumé bullet (D3).</label></li>
-</ul>
-</div>
-<p><strong>Tip:</strong> the notes under each slide (speaker notes) tell you what to write and say.</p>
-<p><a class="button light" href="/brooklin-coop/summative/my-co-op-story-template.pptx" download>No copy in Classroom? Download the slide template</a></p>
-<details class="backup-box"><summary>Optional: plan your 2 skills here</summary>
-<label for="p1">Skill 1: what it is, how I learned it, and my proof</label>
-<textarea id="p1" data-kind="summative plan" rows="3" maxlength="3000"></textarea>
-<label for="p2">Skill 2: what it is, how I learned it, and my proof</label>
-<textarea id="p2" data-kind="summative plan" rows="3" maxlength="3000"></textarea>
-<label for="p3">Proof I still need, and what I will ask my supervisor (and when)</label>
-<textarea id="p3" data-kind="summative plan" rows="3" maxlength="3000"></textarea>
-<label for="p4">My next step after co-op: ideas</label>
-<p class="small">Your ikigai from November 4 can help.</p>
-<textarea id="p4" data-kind="summative plan" rows="3" maxlength="3000"></textarea>
-<p><button class="button light" data-download="summative plan" type="button">Download my plan</button></p>
-<p class="small">This plan is just for you. You don’t turn it in.</p>
-</details>
-<p class="step-complete"><label><input type="checkbox" data-step="work" data-draft-key="step-work">I finished: Start your slides</label></p>
-</section>
-
-<section id="exit" class="classroom-assignment">
-<div class="canvas-badge-row"><span class="canvas-badge assignment">Classroom assignment</span></div>
-<div class="eyebrow">Step 8 · about 10 minutes</div>
-<h2>Exit ticket.</h2>
-<div class="do"><h3>Do this</h3>
-<ol>
-<li>In Classroom, open <strong>Integration Day 3 — Exit Ticket</strong>.</li>
-<li>Answer the 4 questions below.</li>
-<li>Click <strong>Turn in</strong> before you leave.</li>
-</ol>
-<p><a class="button" href="https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all" target="_blank" rel="noopener">Open Co-op Classwork ↗</a></p>
-</div>
-<ol>
-<li><strong>My best skill is: ___</strong></li>
-<li><strong>Co-op Desk is up to date.</strong> Yes / No</li>
-<li><strong>Done today:</strong> workbook turned in? slides started?</li>
-<li><strong>I will ask my supervisor about photos on: ___</strong> (before Fri, Dec 18)</li>
-</ol>
-<details class="backup-box"><summary>No Google Doc? Write your exit ticket here instead</summary>
+<textarea id="d2" data-kind="workbook" rows="2" maxlength="5000"></textarea>
+<label for="d3">D3. My résumé lines</label>
+<textarea id="d3" data-kind="workbook" rows="3" maxlength="5000" placeholder="Co-op Student, ___ (Sept 2026 – Jan 2027)&#10;• …"></textarea>
+<label for="d4">D4. My reference: who (their job) and when</label>
+<textarea id="d4" data-kind="workbook" rows="2" maxlength="5000"></textarea>
+<p><button class="button light" data-download="workbook" type="button">Download workbook</button></p>
+<p role="status" data-status="workbook"></p>
 <label for="exit-skill">1. My best skill is:</label>
-<textarea id="exit-skill" data-kind="exit ticket" rows="3" maxlength="5000" ></textarea>
-<label for="exit-desk">2. Are my Co-op Desk hours and logs up to date?</label>
-<textarea id="exit-desk" data-kind="exit ticket" rows="2" maxlength="5000" placeholder="Yes / Dates I need to fix: …"></textarea>
+<textarea id="exit-skill" data-kind="exit ticket" rows="2" maxlength="5000"></textarea>
+<label for="exit-desk">2. Co-op Desk is up to date (yes/no)</label>
+<textarea id="exit-desk" data-kind="exit ticket" rows="1" maxlength="5000"></textarea>
 <label for="exit-progress">3. Done today</label>
-<textarea id="exit-progress" data-kind="exit ticket" rows="3" maxlength="5000" placeholder="Workbook turned in: yes/no&#10;Slides started: yes/no"></textarea>
+<textarea id="exit-progress" data-kind="exit ticket" rows="2" maxlength="5000" placeholder="Workbook turned in: yes/no&#10;Slides started: yes/no"></textarea>
 <label for="exit-plan">4. I will ask my supervisor about photos on:</label>
-<textarea id="exit-plan" data-kind="exit ticket" rows="3" maxlength="5000" ></textarea>
-<p><button class="button light" data-download="exit ticket" type="button">Download my exit ticket</button></p>
-<p role="status" data-status="exit ticket"></p></details>
-<div class="callout"><p><strong>Before you leave:</strong> turn in your exit ticket. Your slides are due on Classroom <strong>Tuesday, January 12</strong> (11:59 p.m.). You present on <strong>Wednesday, January 13</strong>.</p></div>
-<p class="step-complete"><label><input type="checkbox" data-step="exit" data-draft-key="step-exit">I finished: Exit ticket &amp; turned in</label></p>
-</section>
+<textarea id="exit-plan" data-kind="exit ticket" rows="1" maxlength="5000"></textarea>
+<p><button class="button light" data-download="exit ticket" type="button">Download exit ticket</button></p>
+<p role="status" data-status="exit ticket"></p>
+<p class="small">Blank copies: <a href="workbook.docx" download>Workbook</a> · <a href="exit-ticket.docx" download>Exit ticket</a></p>
+<p id="draft-status" role="status" class="small">Checking draft storage…</p>
+<button class="button light" id="clear-draft" type="button">Clear my answers on this device</button>
+<div id="clear-confirm" hidden>
+<p>Clear your answers on this page? Your Google Docs stay safe.</p>
+<button class="button" id="confirm-clear" type="button">Yes, clear</button>
+<button class="button light" id="cancel-clear" type="button">Keep</button></div>
+</details>
+<noscript><p class="small">Use your Google Doc in Classroom.</p></noscript>
 
-</div>
-</div>
 </main>
 <footer>Brooklin High School · DCO3O9 · Semester 1, 2026–2027</footer>
 </body>

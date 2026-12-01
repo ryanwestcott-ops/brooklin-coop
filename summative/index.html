@@ -3,48 +3,37 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Summative · My Co-op Story | Brooklin Co-op</title>
-<meta name="description" content="DCO3O9 co-op summative: a 5–7 minute presentation about your placement and each integration day. Slides due Tuesday, January 12; present Wednesday, January 13, 2027.">
+<title>My Co-op Story | Brooklin Co-op</title>
+<meta name="description" content="DCO3O9 final project: a 5–7 minute talk with slides. Slides due Tuesday, January 12; present Wednesday, January 13, 2027.">
 <link rel="stylesheet" href="/brooklin-coop/style.css">
 <style>
-.lesson section h3{margin-top:24px}
-.lesson{min-width:0}
-.slides{counter-reset:slide;list-style:none;padding:0!important;margin:12px 0 0}
-.slides li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid #d6d8db;margin:0!important}
-.slides li::before{content:attr(data-n);font-family:Manrope,sans-serif;font-weight:800;font-size:18px;color:#00677c;background:#e9f7fb;border-radius:50%;width:36px;height:36px;display:grid;place-items:center}
-.slides strong{display:block;font-size:18px}
-.slides .say{display:block}
-.slides .find{display:block;font-size:15px;color:#56585b;margin-top:4px}
-.slides .part{display:block;grid-column:1/-1;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#00677c;padding:18px 0 0;border:0}
-.slides .part::before{content:none}
-.rubric{width:100%;min-width:640px;border-collapse:collapse;font-size:15px;margin:10px 0 18px}
-.rubric th,.rubric td{border:1px solid #d6d8db;padding:9px 11px;text-align:left;vertical-align:top}
-.rubric th{background:#eef4f6;font-family:Manrope,sans-serif}
+main{max-width:860px}
+.hero h1{font-size:clamp(44px,8vw,76px);margin:8px 0 6px;color:#00677c}
+.hero p{font-size:20px;color:#444;margin:0}
+.dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 16px}
+.date{border:2px solid #9fbec7;border-radius:12px;padding:14px 16px;font-size:18px;background:#fff}
+.date b{display:block;font-size:24px;letter-spacing:-.02em}
+.date.due{border:3px solid #bb9000;background:#fff6cc}
+.block{background:#fff;border:2px solid #d6d8db;border-radius:14px;padding:20px 22px;margin:16px 0}
+.block h2{font-size:30px;margin:0 0 12px;letter-spacing:-.03em}
+.checks{list-style:none;padding:0;margin:0}
+.checks li{margin:0}
+.checks label{display:flex;align-items:center;gap:12px;font-size:21px;padding:9px 0;border-bottom:1px solid #e3e6e8;cursor:pointer}
+.checks input{width:24px;height:24px;accent-color:#006d89;flex:none}
+.slides{width:100%;border-collapse:collapse;font-size:19px}
+.slides td{border-bottom:1px solid #e3e6e8;padding:8px 6px;vertical-align:top}
+.slides td:first-child{width:46px;font-weight:800;color:#00677c}
+.slides td:nth-child(2){font-weight:700;width:38%}
+.bubble{border:3px solid #111;border-radius:18px;padding:10px 16px;font-size:20px;margin:0 0 12px;max-width:560px}
+.no{font-size:19px;margin:0}
+.marks{width:100%;border-collapse:collapse;font-size:19px}
+.marks td{border-bottom:1px solid #e3e6e8;padding:8px 6px}
+.marks td:first-child{font-weight:700;width:42%}
+.rubric{width:100%;min-width:640px;border-collapse:collapse;font-size:14px;margin:10px 0}
+.rubric th,.rubric td{border:1px solid #d6d8db;padding:7px 9px;text-align:left;vertical-align:top}
+.rubric th{background:#eef4f6}
 .table-scroll{overflow-x:auto}
-.task-list{list-style:none;padding:0!important}.task-list input{accent-color:#00677c;margin-right:10px;width:18px;height:18px;vertical-align:-3px}
-/* Same plain-language scaffolds as the integration day pages. */
-.do{background:#fff8dc;border:1px solid #e3c766;border-left:6px solid #bb9000;border-radius:8px;padding:18px 22px 10px;margin:0 0 24px}
-.lesson .do h3{font-size:19px;letter-spacing:-.01em;margin:0 0 10px}
-.do ol,.do ul{margin:0 0 10px}
-.do li{margin-bottom:8px}
-.today{background:#fff;border:2px solid #00758e;border-radius:12px;padding:26px 28px;margin:0 0 28px}
-.today h2{margin-bottom:12px}
-.today ol{padding-left:0;margin:0 0 18px;list-style:none;counter-reset:s}
-.today li{display:flex;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid #e3e6e8}
-.today li::before{counter-increment:s;content:counter(s);flex:none;width:30px;height:30px;border-radius:50%;background:#231f20;color:#fff;font-weight:700;font-size:15px;display:grid;place-items:center}
-.dates{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 22px}
-.date{border:1px solid #c4d7dc;border-radius:10px;padding:14px 16px;background:#f4fafb}
-.date b{display:block;font-family:Manrope,sans-serif;font-size:20px;letter-spacing:-.02em;color:#231f20}
-.date span{font-size:15px}
-.date.due{background:#fff8dc;border:2px solid #bb9000}
-.words{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 22px;padding:0!important;list-style:none;margin:10px 0 0}
-.words li{margin:0}
-.marks{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:12px 0 18px}
-.mark{border:1px solid #d6d8db;border-radius:10px;padding:14px 16px;background:#fafbfc}
-.mark b{display:block;font-family:Manrope,sans-serif;font-size:17px}
-.mark span{font-size:15px}
-@media(max-width:800px){.dates,.words,.marks{grid-template-columns:1fr}.today{padding:20px 18px}}
-@media print{.side{display:none}details{display:block}}
+@media(max-width:640px){.dates{grid-template-columns:1fr}.block h2{font-size:25px}}
 </style>
 </head>
 <body>
@@ -54,195 +43,87 @@
 <main id="main">
 
 <div class="hero">
-<div class="eyebrow">DCO3O9 · Final project (summative) · 40 marks</div>
-<h1>My Co-op Story.</h1>
-<p class="intro">A 5–7 minute talk, with slides, about your co-op: what you learned, what you took from each integration day, and what you will do next.</p>
+<div class="eyebrow">Final project · 40 marks</div>
+<h1>My Co-op Story</h1>
+<p>A 5–7 minute talk with slides.</p>
 </div>
 
-<div class="today" id="steps">
-<h2>The 3 dates that matter.</h2>
 <div class="dates">
-<div class="date"><b>Fri, Dec 18</b><span>Ask your supervisor about photos and feedback. (Last placement day before the break.)</span></div>
-<div class="date due"><b>Tue, Jan 12</b><span><strong>Slides due.</strong> Turn them in on Google Classroom by 11:59 p.m.</span></div>
-<div class="date"><b>Wed, Jan 13</b><span>Present in the BHS library.</span></div>
+<div class="date"><b>Fri, Dec 18</b>Ask about photos</div>
+<div class="date due"><b>Tue, Jan 12</b>Slides due</div>
+<div class="date"><b>Wed, Jan 13</b>Present</div>
 </div>
-<h2>What to do, step by step.</h2>
-<ol>
-<li><span>In Classroom, open <strong>Co-op Summative — My Co-op Story</strong>. Your own copy of the slides is attached.</span></li>
-<li><span>Fill in each slide. The grey text in each box tells you what to write. Delete it when you’re done.</span></li>
-<li><span>Get proof for your 2 skill slides. <a href="#evidence">Ask your supervisor</a> before Friday, December 18.</span></li>
-<li><span>Copy in your work from the 3 integration days (October 7, November 4, December 2).</span></li>
-<li><span>Practise out loud with a timer: 5–7 minutes.</span></li>
-<li><span>Use the <a href="#checklist">checklist</a>. Then click <strong>Turn in</strong> by <strong>Tuesday, January 12</strong>.</span></li>
-<li><span>Present on Wednesday, January 13.</span></li>
-</ol>
-<p><a class="button" href="https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all" target="_blank" rel="noopener">Open Co-op Classwork ↗</a> <a class="button light" href="my-co-op-story-template.pptx" download>No copy in Classroom? Download the slides</a></p>
-<p class="small">Instructions and marking on paper: <a href="summative-instructions.docx" download>Word version</a>.</p>
-</div>
+<p><a class="button" href="https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all" target="_blank" rel="noopener">Open Classroom ↗</a> <a class="button light" href="my-co-op-story-template.pptx" download>Download slides</a></p>
 
-<div class="layout">
-<aside class="side">
-<a href="#what">1. What you are making</a>
-<a href="#slides">2. Slide by slide</a>
-<a href="#evidence">3. Proof &amp; privacy</a>
-<a href="#timeline">4. Dates</a>
-<a href="#rubric">5. How it is marked</a>
-<a href="#checklist">6. Before you turn in</a>
-</aside>
-<div class="lesson">
-
-<section id="what">
-<div class="eyebrow">Part 1 of this page</div>
-<h2>What you are making.</h2>
-<p>About 12–14 slides. Your talk has 3 parts:</p>
-<ol>
-<li><strong>What I learned at placement:</strong> my placement, 2 skills with proof, and how I’ve grown since September.</li>
-<li><strong>Integration days:</strong> one slide each for October 7 (my goal), November 4 (my well-being toolkit) and December 2 (my skills and résumé).</li>
-<li><strong>What’s next:</strong> my next step, and advice for next year’s co-op students.</li>
-</ol>
-<p>You already have most of this. It’s in your Co-op Desk logs and your integration day work in Classroom.</p>
-<h3>Words you will see</h3>
-<ul class="words">
-<li><strong>Summative:</strong> your big final project. It is 40 marks.</li>
-<li><strong>Evidence:</strong> proof. Something that shows what you really did.</li>
-<li><strong>Integration day:</strong> a day back at school (Oct 7, Nov 4, Dec 2).</li>
-<li><strong>Speaker notes:</strong> the box under each slide. It has tips, and you can write your talking points there.</li>
-<li><strong>Rubric:</strong> the chart that shows how you get marks.</li>
-<li><strong>Supervisor:</strong> the person in charge of you at placement.</li>
-</ul>
-<h3>I can…</h3>
-<ul>
-<li>explain my placement, my job and at least 2 skills I learned, with proof.</li>
-<li>show how I have grown since September.</li>
-<li>connect each integration day to my placement.</li>
-<li>explain my next step and how co-op helped me choose it.</li>
-<li>present clearly in 5–7 minutes, with a picture on every slide.</li>
+<section class="block" id="steps">
+<h2>Steps</h2>
+<ul class="checks">
+<li><label><input type="checkbox">Fill in every slide</label></li>
+<li><label><input type="checkbox">Get photos of your work (ask first)</label></li>
+<li><label><input type="checkbox">Practise: 5–7 minutes</label></li>
+<li><label><input type="checkbox">Turn in by Tue, Jan 12</label></li>
 </ul>
 </section>
 
-<section id="slides" class="classroom-assignment">
-<div class="canvas-badge-row"><span class="canvas-badge assignment">Classroom assignment · Summative</span></div>
-<div class="eyebrow">Part 2 of this page</div>
-<h2>Slide by slide.</h2>
-<div class="do"><h3>Do this</h3>
-<ol>
-<li>Go through your slides in order. The numbers here match your slides.</li>
-<li>Put what it says on each one. “Find it in” tells you where to look.</li>
-<li>Talk for about 30–45 seconds per slide.</li>
-</ol>
-</div>
-<ol class="slides">
-<li class="part">Start</li>
-<li data-n="1"><div><strong>Title: My Co-op Story</strong><span class="say">Your name, the type of workplace, your job, and about how many hours you did.</span><span class="find">Find it in: Co-op Desk (hours).</span></div></li>
-<li data-n="2"><div><strong>My placement</strong><span class="say">What the workplace does. What your job is. What a normal day looks like.</span><span class="find">Find it in: your Day 2 placement research and your logs.</span></div></li>
-<li class="part">Part 1 · What I learned</li>
-<li data-n="4"><div><strong>Skill 1</strong><span class="say">What the skill is. Why it matters there. How you learned it. How good you are at it now. Show your proof.</span><span class="find">Find it in: your logs, photos of your work, supervisor feedback.</span></div></li>
-<li data-n="5"><div><strong>Skill 2</strong><span class="say">Same as Skill 1, with a different skill. (Add a Skill 3 slide if you have time.)</span><span class="find">Find it in: the same places.</span></div></li>
-<li data-n="6"><div><strong>Then vs. now</strong><span class="say">Your first week compared with now. What can you do on your own now? What are you trusted with? What changed in you?</span><span class="find">Find it in: your first logs compared with your newest logs.</span></div></li>
-<li class="part">Part 2 · Integration days</li>
-<li data-n="8"><div><strong>October 7 · My goal</strong><span class="say">The goal you set. What you did and what happened. What you learned. (It’s OK if the goal didn’t work out. Say what you learned.)</span><span class="find">Find it in: Classroom, <em>Integration Day 1 — Placement Reflection &amp; Next Goal</em>.</span></div></li>
-<li data-n="9"><div><strong>November 4 · Well-being</strong><span class="say">Copy in 1–2 slides from your toolkit. Add one line: what still works for you? Only share what you are comfortable sharing.</span><span class="find">Find it in: Classroom, <em>Integration Day 2 — My Mental Health Toolkit</em>. (Right-click a slide → Copy, then paste.)</span></div></li>
-<li data-n="10"><div><strong>December 2 · Skills for Success</strong><span class="say">Your top 3 skills with proof, the skill you want to get better at, your best résumé bullet, and who you will ask to be a reference.</span><span class="find">Find it in: Classroom, <em>Integration Day 3 — Skills for Success Workbook</em> (D1–D4).</span></div></li>
-<li class="part">Part 3 · What’s next</li>
-<li data-n="12"><div><strong>My next step</strong><span class="say">A course, program, apprenticeship, job or career you want to try. Did co-op change your plan? What is one step you will take in the next 3 months?</span><span class="find">Find it in: your ikigai from November 4.</span></div></li>
-<li data-n="13"><div><strong>Advice and thanks</strong><span class="say">2 or 3 tips for next year’s co-op students. Thank your placement. Say their job or type of workplace, not their name.</span></div></li>
-<li data-n="14"><div><strong>Thank you / questions</strong><span class="say">Ask the class if they have 1 or 2 questions.</span></div></li>
-</ol>
-<p class="small">The numbers match the slide numbers in your template. Slides 3, 7 and 11 are “section divider” slides between the parts. You can keep them or delete them.</p>
+<section class="block classroom-assignment" id="slides">
+<h2>Your slides</h2>
+<table class="slides">
+<tr><td>1</td><td>Title</td><td>Name, workplace, hours</td></tr>
+<tr><td>2</td><td>My placement</td><td>What you do there</td></tr>
+<tr><td>4</td><td>Skill 1</td><td>Skill + proof</td></tr>
+<tr><td>5</td><td>Skill 2</td><td>Skill + proof</td></tr>
+<tr><td>6</td><td>Then vs. now</td><td>How you grew</td></tr>
+<tr><td>8</td><td>Oct 7</td><td>Your goal</td></tr>
+<tr><td>9</td><td>Nov 4</td><td>1–2 toolkit slides</td></tr>
+<tr><td>10</td><td>Dec 2</td><td>Your 3 skills</td></tr>
+<tr><td>12</td><td>Next step</td><td>What you will do next</td></tr>
+<tr><td>13</td><td>Advice</td><td>Tips + thank you</td></tr>
+<tr><td>14</td><td>Questions</td><td>Ask for questions</td></tr>
+</table>
 </section>
 
-<section id="evidence">
-<div class="eyebrow">Part 3 of this page</div>
-<h2>Proof and privacy.</h2>
-<div class="do"><h3>Do this before Friday, December 18</h3>
-<ol>
-<li>Ask your supervisor if you can take photos of <strong>your own work</strong>.</li>
-<li>Ask if they will give you one sentence of feedback.</li>
-<li>Take your photos at placement. Keep them in your Google Drive.</li>
-</ol>
-</div>
-<div class="callout"><p><strong>You could say:</strong> “For my co-op presentation at school, could I take a photo of [something I made or set up]? It won’t show any people or private information. Would you also give me one sentence of feedback?”</p></div>
-<h3>Good proof</h3>
-<ul>
-<li>A photo of something <strong>you</strong> built, set up, fixed, organized, cooked or made.</li>
-<li>A photo of you doing a task (only if your workplace says yes).</li>
-<li>A checklist or how-to sheet you now use on your own (with private details removed).</li>
-<li>What your supervisor said about you. Your weekly sign-offs count.</li>
-<li>Your logs: a task you needed help with at first, and later did alone.</li>
-<li>A before-and-after picture.</li>
-</ul>
-<h3>Never show</h3>
-<ul>
-<li>Customers, clients, patients, children, or coworkers who didn’t say yes.</li>
-<li>Names, records, screens, papers, or anything private.</li>
-<li>Anything your workplace says is private.</li>
-</ul>
-<p><strong>No photos allowed?</strong> Use a picture from the internet of a similar task, draw a diagram, or describe your work in words. Call people by their job (“my supervisor”), not their name.</p>
-<p class="small"><strong>Presenting to the whole class is hard for you?</strong> Talk to Mr. Westcott early. You might present to a small group or record it instead.</p>
+<section class="block" id="evidence">
+<h2>Photos: ask first</h2>
+<div class="bubble">“Can I take a photo of my work for school? No people in it.”</div>
+<p class="no"><b>No</b> people. <b>No</b> names. <b>No</b> private papers.</p>
 </section>
 
-<section id="timeline">
-<div class="eyebrow">Part 4 of this page</div>
-<h2>Dates.</h2>
-<ul class="task-list">
-<li><strong>Wed, Dec 2:</strong> You get the project. Start your slides in class.</li>
-<li><strong>Before Fri, Dec 18:</strong> Ask your supervisor about photos and feedback. Collect your proof.</li>
-<li><strong>Dec 21 – Jan 1:</strong> Holiday break. No co-op.</li>
-<li><strong>Jan 4 – 11:</strong> Finish your slides. Practise with a timer.</li>
-<li><strong>Tue, Jan 12:</strong> <strong>Slides due.</strong> Turn them in on Google Classroom by 11:59 p.m.</li>
-<li><strong>Wed, Jan 13:</strong> Present in the BHS library.</li>
+<section class="block" id="checklist">
+<h2>Before you turn in</h2>
+<ul class="checks">
+<li><label><input type="checkbox">A picture on every slide</label></li>
+<li><label><input type="checkbox">Grey text deleted</label></li>
+<li><label><input type="checkbox">No names. No faces without OK.</label></li>
+<li><label><input type="checkbox">Practised: 5–7 minutes</label></li>
+<li><label><input type="checkbox">Clicked Turn in</label></li>
 </ul>
 </section>
 
-<section id="rubric">
-<div class="eyebrow">Part 5 of this page</div>
-<h2>How it is marked.</h2>
-<p>4 parts. Each is out of 10. Total: <strong>40</strong>.</p>
-<div class="marks">
-<div class="mark"><b>Knowledge (/10)</b><span>You explain your workplace, your job and your skills clearly and correctly.</span></div>
-<div class="mark"><b>Thinking (/10)</b><span>You think about how you grew, and you show proof. You are honest about your goal.</span></div>
-<div class="mark"><b>Communication (/10)</b><span>Clear slides with a picture on each. You talk to the audience, not read. 5–7 minutes. No private info.</span></div>
-<div class="mark"><b>Application (/10)</b><span>You connect your placement and integration days to a clear next step.</span></div>
-</div>
-<p class="small">Missing slides or missing proof lower your mark. Mr. Westcott sets how much this counts toward your final grade.</p>
-<details><summary>See the full rubric</summary>
+<section class="block" id="rubric">
+<h2>Marks (40)</h2>
+<table class="marks">
+<tr><td>Knowledge /10</td><td>Explain your job and skills.</td></tr>
+<tr><td>Thinking /10</td><td>Show proof. Show how you grew.</td></tr>
+<tr><td>Communication /10</td><td>Clear slides. Talk, don’t read.</td></tr>
+<tr><td>Application /10</td><td>Connect it to your next step.</td></tr>
+</table>
+<details><summary>Full rubric</summary>
 <div class="table-scroll">
 <table class="rubric">
 <thead><tr><th scope="col">Category</th><th scope="col">Level 4 · 8–10</th><th scope="col">Level 3 · 7</th><th scope="col">Level 2 · 6</th><th scope="col">Level 1 · 5</th></tr></thead>
 <tbody>
-<tr><th scope="row">Knowledge &amp; Understanding<br><span class="small">placement, role, skills, ideas from integration days</span></th><td>Thorough, accurate explanation of the workplace, role and skills, using integration-day ideas correctly</td><td>Considerable understanding; mostly accurate and detailed</td><td>Some understanding; some details missing</td><td>Limited understanding; few details</td></tr>
-<tr><th scope="row">Thinking &amp; Investigation<br><span class="small">reflection, evidence of growth, goals</span></th><td>Insightful reflection; strong evidence shows growth; honest analysis of goals (what, so what, now what)</td><td>Clear reflection supported by evidence</td><td>Some reflection; evidence is general</td><td>Limited reflection; little evidence</td></tr>
-<tr><th scope="row">Communication<br><span class="small">slides, visuals, delivery, timing</span></th><td>Well organized; strong visuals on every slide; clear, confident delivery to the audience; 5–7 minutes; privacy respected</td><td>Organized; visuals on most slides; clear delivery; close to time</td><td>Some organization; few visuals; reads from slides; time is off</td><td>Hard to follow; limited visuals or delivery</td></tr>
-<tr><th scope="row">Application<br><span class="small">connections and next steps</span></th><td>Makes strong connections between placement, integration days and a specific next step; transfers skills to new situations</td><td>Clear connections and a reasonable next step</td><td>Some connections; next step is vague</td><td>Few connections; no clear next step</td></tr>
+<tr><th scope="row">Knowledge &amp; Understanding</th><td>Thorough, accurate explanation of the workplace, role and skills, using integration-day ideas correctly</td><td>Considerable understanding; mostly accurate and detailed</td><td>Some understanding; some details missing</td><td>Limited understanding; few details</td></tr>
+<tr><th scope="row">Thinking &amp; Investigation</th><td>Insightful reflection; strong evidence shows growth; honest analysis of goals (what, so what, now what)</td><td>Clear reflection supported by evidence</td><td>Some reflection; evidence is general</td><td>Limited reflection; little evidence</td></tr>
+<tr><th scope="row">Communication</th><td>Well organized; strong visuals on every slide; clear, confident delivery to the audience; 5–7 minutes; privacy respected</td><td>Organized; visuals on most slides; clear delivery; close to time</td><td>Some organization; few visuals; reads from slides; time is off</td><td>Hard to follow; limited visuals or delivery</td></tr>
+<tr><th scope="row">Application</th><td>Makes strong connections between placement, integration days and a specific next step; transfers skills to new situations</td><td>Clear connections and a reasonable next step</td><td>Some connections; next step is vague</td><td>Few connections; no clear next step</td></tr>
 </tbody>
 </table>
 </div>
 </details>
 </section>
 
-<section id="checklist" class="classroom-assignment">
-<div class="canvas-badge-row"><span class="canvas-badge assignment">Classroom assignment · Summative</span></div>
-<div class="eyebrow">Part 6 of this page</div>
-<h2>Before you turn in.</h2>
-<div class="do"><h3>Tick each one. Then turn in by Tuesday, January 12.</h3>
-<ul class="task-list">
-<li><label><input type="checkbox">Every slide has a picture. I deleted all the grey instruction text.</label></li>
-<li><label><input type="checkbox">My 2 skill slides each show proof.</label></li>
-<li><label><input type="checkbox">I have a slide for each integration day: October 7, November 4 and December 2.</label></li>
-<li><label><input type="checkbox">No names, private records, or photos of people who didn’t say yes.</label></li>
-<li><label><input type="checkbox">I practised out loud with a timer: 5–7 minutes.</label></li>
-<li><label><input type="checkbox">My speaker notes are short points, not paragraphs to read.</label></li>
-<li><label><input type="checkbox">I downloaded a PDF copy, just in case (File → Download → PDF).</label></li>
-<li><label><input type="checkbox">In Classroom, I opened <strong>Co-op Summative — My Co-op Story</strong> and clicked <strong>Turn in</strong>.</label></li>
-</ul>
-</div>
-<p class="small">These tick boxes are just for you. They don’t save or turn anything in.</p>
-<div class="classroom-destination"><strong>Turn in on Google Classroom:</strong> Co-op Summative — My Co-op Story · <strong>Due Tuesday, January 12, 11:59 p.m.</strong></div>
-<p><a class="button" href="https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all" target="_blank" rel="noopener">Open Co-op Classwork ↗</a></p>
-</section>
+<p class="small">Hard to present to the class? Talk to Mr. Westcott. · <a href="summative-instructions.docx" download>Print this page (Word)</a></p>
 
-</div>
-</div>
 </main>
 <footer>Brooklin High School · DCO3O9 · Semester 1, 2026–2027</footer>
 </body>

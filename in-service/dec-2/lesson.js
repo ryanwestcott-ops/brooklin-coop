@@ -9,7 +9,7 @@
   const progressText=document.getElementById('progress-text');
   const confirm=document.getElementById('clear-confirm');
   const steps=[...document.querySelectorAll('input[data-step]')];
-  function progress(){const count=steps.filter(input=>input.checked).length;meter.value=count;progressText.textContent=`${count} of ${steps.length} steps checked`;}
+  function progress(){const count=steps.filter(input=>input.checked).length;meter.value=count;progressText.textContent=`${count} of ${steps.length}`;}
   function save(){
     const draft={answers:{},checks:{}};
     fields.forEach(field=>draft.answers[field.id]=field.value);
