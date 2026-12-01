@@ -6,6 +6,20 @@ Course Classwork: https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all
 
 The day has two halves. **Part 1 (first period)** is the lesson: Skills for Success, résumé bullets and references. **Part 2 (second period)** launches the summative and gives students work time.
 
+## Updated December 1: plain-language version
+
+The lesson page, `workbook.docx` and `exit-ticket.docx` were rewritten for students who find reading hard:
+
+- A **Today, step by step** list at the top of the page, and a yellow **Do this** box at the start of every step.
+- One place to write: the Google Doc. The website answer boxes are now a backup inside **No Google Doc?** dropdowns.
+- A **Words you will see today** list (integration day, Skills for Success, evidence, résumé, reference, summative).
+- The workbook has a skill/proof table for D1, sentence starters for D2, labelled rows for D3 (title line + bullets) and D4 (who, when, what I'll say).
+- The exit ticket uses X-boxes for questions 2 and 3, and separate rows for question 4. It fits on one page.
+- Work time names the Oct 7 and Nov 4 Classroom assignments so students can find their goal and toolkit.
+- The supervisor deadline is **Friday, December 18** everywhere (the last placement day before the break).
+
+**If you already made the Google Docs on November 18, replace them:** upload the new `workbook.docx` and `exit-ticket.docx`, choose **File → Save as Google Docs**, and attach the new versions to posts 1 and 3. Do this before you post or schedule them. Classroom gives each student a copy of whatever file is attached when the post goes out.
+
 ## Before class: make the templates
 
 1. Upload `workbook.docx` and `exit-ticket.docx` (this folder) and `summative/summative-instructions.docx` to Drive. Open each one and choose **File → Save as Google Docs**.
@@ -16,7 +30,9 @@ The day has two halves. **Part 1 (first period)** is the lesson: Skills for Succ
 
 Attach: the workbook Google Doc with **Make a copy for each student**.
 
-> Follow Part 1 of today's lesson. D1: your top 3 Skills for Success with placement evidence. D2: one skill to keep building. D3: 2–3 résumé bullets from co-op. D4: your reference plan. You will use D1 and D3 in your summative presentation. Turn in when finished.
+> Write all your answers in this Doc. Follow steps 3, 4 and 5 on the lesson page.
+> D1: your top 3 skills and what you did for each. D2: one skill to get better at. D3: your résumé title line and 2–3 bullets. D4: your reference plan.
+> Click Turn in when you finish. You need D1 and D3 for your final presentation.
 > Lesson: https://ryanwestcott-ops.github.io/brooklin-coop/in-service/dec-2/
 
 ## Post 2: Co-op Summative — My Co-op Story
@@ -24,14 +40,14 @@ Attach: the workbook Google Doc with **Make a copy for each student**.
 Attach: the Slides template with **Make a copy for each student**, and the instructions Doc as **Students can view**. Points: 40 (or your own scale). Due date: your choice, at least one day before January 13 so you can load the decks.
 
 > Create a 5–7 minute presentation telling your co-op story. Part 1, demonstration of learning: your placement, two skills with evidence, then vs. now. Part 2, integration days: your October 7 goal, 1–2 slides from your November 4 Mental Health Toolkit, and your December 2 Skills for Success. Part 3, looking ahead: your next step and advice for next year's students.
-> Use the attached template; the speaker notes have tips for each slide. Ask your supervisor about photos of your own work BEFORE the holiday break. No people or private information without permission.
+> Use the attached template; the speaker notes have tips for each slide. Ask your supervisor about photos of your own work before Friday, December 18. No people or private information without permission.
 > You will present on Wednesday, January 13 in the BHS library. Instructions and rubric are attached and online: https://ryanwestcott-ops.github.io/brooklin-coop/summative/
 
 ## Post 3: Integration Day 3 — Exit Ticket
 
 Attach: the exit ticket Google Doc with **Make a copy for each student**.
 
-> Complete this LAST. Answer the four questions: the Skill for Success you will show off, your Co-op Desk status, where you are with today's work and the summative, and your plan before the break. Turn in before you leave.
+> Do this LAST. Answer the 4 questions in this Doc. Click Turn in before you leave.
 > Lesson: https://ryanwestcott-ops.github.io/brooklin-coop/in-service/dec-2/#exit
 
 ## Timing (150 minutes)
@@ -56,4 +72,4 @@ Walkthrough suggestion (15 minutes): show the summative page; open the template 
 - The Skills for Success list is the Government of Canada framework (nine skills, introduced in 2021 to replace the Essential Skills). The link on the page could not be rechecked from the build environment. Click it before class.
 - The résumé examples are generic. Students should use only what they actually did and write "under supervision" where true.
 - Reference guidance: ask in person before the final co-op day (January 25), get a work contact, never list someone without permission, and keep contact details out of the workbook.
-- Website answers save to localStorage key `brooklin-coop:integration-day-3:2026:draft:v1` on the same browser only. Nothing is sent to the public repository.
+- Website answers (the backup boxes) save to localStorage key `brooklin-coop:integration-day-3:2026:draft:v1` on the same browser only. Nothing is sent to the public repository.
