@@ -17,6 +17,7 @@ The lesson page, `workbook.docx` and `exit-ticket.docx` were rewritten for stude
 - The exit ticket uses X-boxes for questions 2 and 3, and separate rows for question 4. It fits on one page.
 - Work time names the Oct 7 and Nov 4 Classroom assignments so students can find their goal and toolkit.
 - The supervisor deadline is **Friday, December 18** everywhere (the last placement day before the break).
+- The summative page and instructions Doc were rewritten the same way. Slides are due **Tuesday, January 12** everywhere students see it.
 
 **If you already made the Google Docs on November 18, replace them:** upload the new `workbook.docx` and `exit-ticket.docx`, choose **File → Save as Google Docs**, and attach the new versions to posts 1 and 3. Do this before you post or schedule them. Classroom gives each student a copy of whatever file is attached when the post goes out.
 
@@ -37,11 +38,13 @@ Attach: the workbook Google Doc with **Make a copy for each student**.
 
 ## Post 2: Co-op Summative — My Co-op Story
 
-Attach: the Slides template with **Make a copy for each student**, and the instructions Doc as **Students can view**. Points: 40 (or your own scale). Due date: your choice, at least one day before January 13 so you can load the decks.
+Full paste-ready version (title, points, due date, instructions, attachments): `summative/CLASSROOM_ASSIGNMENT.md`.
+
+Attach: the Slides template with **Make a copy for each student**, and the instructions Doc as **Students can view**. Points: 40. **Due: Tuesday, January 12, 2027, 11:59 PM** (the day before the January 13 in-service).
 
 > Create a 5–7 minute presentation telling your co-op story. Part 1, demonstration of learning: your placement, two skills with evidence, then vs. now. Part 2, integration days: your October 7 goal, 1–2 slides from your November 4 Mental Health Toolkit, and your December 2 Skills for Success. Part 3, looking ahead: your next step and advice for next year's students.
 > Use the attached template; the speaker notes have tips for each slide. Ask your supervisor about photos of your own work before Friday, December 18. No people or private information without permission.
-> You will present on Wednesday, January 13 in the BHS library. Instructions and rubric are attached and online: https://ryanwestcott-ops.github.io/brooklin-coop/summative/
+> Turn in your slides by Tuesday, January 12 at 11:59 p.m. You will present on Wednesday, January 13 in the BHS library. Instructions and rubric are attached and online: https://ryanwestcott-ops.github.io/brooklin-coop/summative/
 
 ## Post 3: Integration Day 3 — Exit Ticket
 
