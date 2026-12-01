@@ -10,8 +10,11 @@
 <script src="lesson.js" defer></script>
 <style>
 main{max-width:860px}
-.hero h1{font-size:clamp(48px,9vw,84px);margin:8px 0 10px;color:#00677c}
-.rule{font-size:22px;font-weight:700;background:#e6f4f8;border-left:6px solid #009ac1;border-radius:6px;padding:14px 18px;margin:0 0 14px}
+.hero h1{font-size:clamp(48px,9vw,84px);margin:8px 0 6px;color:#00677c}
+.hero .goal{font-size:20px;color:#333;margin:0}
+.rule{font-size:22px;font-weight:700;background:#e6f4f8;border-left:6px solid #009ac1;border-radius:6px;padding:14px 18px;margin:18px 0 14px}
+.words{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:16px;color:#333;margin:0 0 14px;padding:0;list-style:none}
+.words b{color:#111}
 .bar{position:sticky;top:0;z-index:10;background:#f5f6f7f2;padding:10px 0;margin:0 0 10px;font-size:17px;font-weight:600;display:flex;gap:12px;align-items:center}
 .bar progress{width:200px;max-width:45%;accent-color:#006d89;height:14px}
 .part{font-size:14px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#00677c;margin:28px 0 10px}
@@ -19,22 +22,32 @@ main{max-width:860px}
 .step{background:#fff;border:2px solid #d6d8db;border-radius:14px;padding:20px 22px;margin:0 0 14px}
 .step h2{display:flex;align-items:center;gap:14px;font-size:30px;margin:0 0 12px;letter-spacing:-.03em}
 .step h2 .n{flex:none;width:44px;height:44px;border-radius:50%;background:#231f20;color:#fff;display:grid;place-items:center;font-size:22px;letter-spacing:0}
-.step p{font-size:19px;margin:0 0 12px}
+.step h3{font-size:20px;margin:16px 0 6px;letter-spacing:-.01em}
+.step p{font-size:18px;margin:0 0 10px}
+.pts{font-size:18px;margin:0 0 12px;padding-left:22px}
+.pts li{margin:0 0 5px}
 .done{display:inline-flex;align-items:center;gap:10px;font-size:18px;font-weight:600;border-top:1px solid #e3e6e8;padding-top:12px;margin-top:6px;width:100%;cursor:pointer}
 .done input{width:24px;height:24px;accent-color:#006d89}
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:0 0 14px}
 .skills div{border:2px solid #00677c;border-radius:10px;padding:8px 12px;font-size:15px;color:#444}
 .skills b{display:block;font-size:19px;color:#111}
-.formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:22px;font-weight:700;margin:0 0 8px}
+.formula{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:22px;font-weight:700;margin:0 0 10px}
 .formula span{border:3px solid #111;border-radius:8px;padding:4px 12px}
-.eg{font-size:18px;color:#333}
-.bubble{border:3px solid #111;border-radius:18px;padding:10px 16px;font-size:19px;margin:0 0 12px;max-width:520px}
+.ex{border-left:4px solid #c9d3d6;padding:4px 12px;margin:0 0 8px;font-size:17px}
+.ex.good{border-color:#2e7d32}.ex.bad{border-color:#b3261e}
+.ex b{display:inline-block;min-width:58px}
+.verbs{font-size:16px;color:#444;margin:0 0 10px}
+.bubble{border:3px solid #111;border-radius:18px;padding:10px 16px;font-size:19px;margin:0 0 12px;max-width:560px}
 .due{border:3px solid #bb9000;background:#fff6cc;border-radius:12px;padding:12px 16px;font-size:22px;font-weight:700;margin:0 0 12px}
 .due small{display:block;font-size:16px;font-weight:400}
+.task-list{list-style:none;padding:0;margin:0 0 12px}
+.task-list label{display:flex;gap:10px;align-items:flex-start;font-size:18px;padding:6px 0;cursor:pointer}
+.task-list input{width:20px;height:20px;margin-top:4px;accent-color:#006d89;flex:none}
+.small{font-size:15px}
 details.backup{margin-top:34px;background:#fff}
 details.backup textarea{display:block;width:100%;padding:12px;font:inherit;border:1px solid #64838d;border-radius:8px;margin:6px 0 18px}
 details.backup label[for]{font-weight:700;display:block;margin-top:14px}
-@media(max-width:640px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.step h2{font-size:25px}.rule{font-size:19px}}
+@media(max-width:640px){.skills{grid-template-columns:repeat(2,minmax(0,1fr))}.step h2{font-size:25px}.rule{font-size:19px}.formula{font-size:17px;gap:5px}.formula span{padding:3px 8px}}
 @media print{.bar,details.backup{display:none}}
 </style>
 </head>
@@ -45,10 +58,17 @@ details.backup label[for]{font-weight:700;display:block;margin-top:14px}
 <main id="main">
 
 <div class="hero">
-<div class="eyebrow">Dec 2 · Integration Day 3</div>
+<div class="eyebrow">Wed, Dec 2 · Integration Day 3 · BHS library</div>
 <h1>TODAY</h1>
+<p class="goal">Name your best work skills. Write them for a résumé. Start your final project.</p>
 </div>
 <p class="rule">Write in your Google Doc. Click Turn in.</p>
+<ul class="words">
+<li><b>Evidence</b> = proof</li>
+<li><b>Résumé</b> = a list of your work, for employers</li>
+<li><b>Reference</b> = someone who tells an employer about you</li>
+<li><b>Summative</b> = your final project</li>
+</ul>
 <p><a class="button" href="https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all" target="_blank" rel="noopener">Open Classroom ↗</a></p>
 
 <div class="bar" aria-label="Your progress"><label for="lesson-progress">Done:</label><progress id="lesson-progress" value="0" max="8"></progress><span id="progress-text" role="status">0 of 8</span></div>
@@ -57,47 +77,81 @@ details.backup label[for]{font-weight:700;display:block;margin-top:14px}
 
 <section class="step" id="start">
 <h2><span class="n">1</span>Open Classroom</h2>
-<p>Open <b>Skills for Success Workbook</b>.</p>
+<ul class="pts">
+<li>Find the topic <b>Integration Day 3</b>.</li>
+<li>Open <b>Skills for Success Workbook</b>.</li>
+<li>You write in this Doc today.</li>
+</ul>
 <label class="done"><input type="checkbox" data-step="start" data-draft-key="step-start">Done</label>
 </section>
 
 <section class="step" id="desk">
 <h2><span class="n">2</span>Check Co-op Desk</h2>
-<p>Hours right? Logs done?</p>
+<ul class="pts">
+<li>Are your days and hours right?</li>
+<li>Is there a log for every day?</li>
+<li>Can’t fix it? Tell Mr. Westcott.</li>
+<li>Don’t add today. Today is a school day.</li>
+</ul>
 <p><a class="button light" href="https://coopdesk.ca" target="_blank" rel="noopener">Open Co-op Desk ↗</a></p>
 <label class="done"><input type="checkbox" data-step="desk" data-draft-key="step-desk">Done</label>
 </section>
 
 <section class="step" id="skills">
 <h2><span class="n">3</span>Write my 3 skills</h2>
-<p>Pick 3. Write what you did. <b>(D1, D2)</b></p>
+<ul class="pts">
+<li>Pick the 3 skills you use most at placement.</li>
+<li><b>D1:</b> for each one, write one thing you really did.</li>
+<li><b>D2:</b> write one skill you want to get better at.</li>
+<li>Stuck? Look at your Co-op Desk logs.</li>
+</ul>
 <div class="skills">
-<div><b>Reading</b>labels, emails</div>
-<div><b>Writing</b>notes, logs</div>
-<div><b>Numbers</b>count, cash</div>
-<div><b>Digital</b>computer, apps</div>
+<div><b>Reading</b>labels, emails, lists</div>
+<div><b>Writing</b>notes, logs, forms</div>
+<div><b>Numbers</b>count, measure, cash</div>
+<div><b>Digital</b>computer, scanner, apps</div>
 <div><b>Problem solving</b>fix a mistake</div>
-<div><b>Communication</b>talk, listen</div>
+<div><b>Communication</b>talk, listen, ask</div>
 <div><b>Teamwork</b>help coworkers</div>
-<div><b>Handling change</b>new task</div>
+<div><b>Handling change</b>new task, busy day</div>
 <div><b>New ideas</b>a better way</div>
 </div>
-<p class="eg">Example: <b>Communication</b> — I explain returns to customers.</p>
+<h3>Say what you did</h3>
+<p class="ex bad"><b>Weak:</b> I have good communication.</p>
+<p class="ex good"><b>Strong:</b> I explain returns to customers.</p>
 <label class="done"><input type="checkbox" data-step="skills" data-draft-key="step-skills">Done</label>
 </section>
 
 <section class="step" id="resume">
 <h2><span class="n">4</span>Write my résumé lines</h2>
-<p><b>(D3, D4)</b></p>
+<ul class="pts">
+<li><b>D3:</b> fill in the title line. Then write 2 lines.</li>
+<li>Only write what you really did.</li>
+</ul>
 <div class="formula"><span>Verb</span>+<span>What</span>+<span>Detail</span></div>
-<p class="eg">Example: Counted stock in 3 aisles every week.</p>
-<div class="bubble">Ask your supervisor: “Can you be my reference?”</div>
+<p class="ex"><b>Title:</b> Co-op Student, Vet Clinic (Sept 2026 – Jan 2027)</p>
+<p class="ex bad"><b>Weak:</b> Did inventory.</p>
+<p class="ex good"><b>Strong:</b> Counted stock in 3 aisles every week.</p>
+<p class="ex bad"><b>Weak:</b> Worked with kids.</p>
+<p class="ex good"><b>Strong:</b> Led a reading group for Grade 1 students.</p>
+<p class="verbs"><b>Verbs:</b> helped · built · cleaned · counted · fixed · made · served · set up · sorted · led</p>
+<h3>D4: My reference</h3>
+<ul class="pts">
+<li>Who will you ask? Write their job, not their name.</li>
+<li>When? Before your last day, Jan 25.</li>
+</ul>
+<div class="bubble">“Can you be my reference when I apply for jobs?”</div>
 <label class="done"><input type="checkbox" data-step="resume" data-draft-key="step-resume">Done</label>
 </section>
 
 <section class="step" id="peer">
-<h2><span class="n">5</span>Turn in workbook</h2>
-<p>Swap with a partner. Fix one thing. Click <b>Turn in</b>.</p>
+<h2><span class="n">5</span>Check and turn in</h2>
+<ul class="pts">
+<li>Swap your résumé lines (D3) with a partner.</li>
+<li>Does each line start with a verb? Does it have a detail?</li>
+<li>Fix one thing. Then click <b>Turn in</b>.</li>
+<li>Not done? Finish at home.</li>
+</ul>
 <label class="done"><input type="checkbox" data-step="peer" data-draft-key="step-peer">Done</label>
 </section>
 
@@ -106,22 +160,43 @@ details.backup label[for]{font-weight:700;display:block;margin-top:14px}
 
 <section class="step" id="launch">
 <h2><span class="n">6</span>Listen: my final project</h2>
+<p>A 5–7 minute talk with slides. 3 parts:</p>
+<ol class="pts">
+<li><b>What I learned:</b> my placement and 2 skills, with proof</li>
+<li><b>Integration days:</b> Oct 7, Nov 4 and Dec 2</li>
+<li><b>What’s next:</b> my next step and advice</li>
+</ol>
 <div class="due">Slides due: Tue, Jan 12<small>Present: Wed, Jan 13</small></div>
-<div class="bubble">Ask your supervisor by Dec 18: “Can I take a photo of my work for school?”</div>
+<h3>Photos: ask first (by Fri, Dec 18)</h3>
+<div class="bubble">“Can I take a photo of my work for school? No people in it.”</div>
 <p><a class="button light" href="/brooklin-coop/summative/">Open My Co-op Story</a></p>
 <label class="done"><input type="checkbox" data-step="launch" data-draft-key="step-launch">Done</label>
 </section>
 
 <section class="step" id="work">
 <h2><span class="n">7</span>Start my slides</h2>
-<p>Open <b>Co-op Summative — My Co-op Story</b> in Classroom.</p>
+<ul class="task-list">
+<li><label><input type="checkbox" data-draft-key="build-1">Open <b>Co-op Summative — My Co-op Story</b> in Classroom.</label></li>
+<li><label><input type="checkbox" data-draft-key="build-2">Fill in the Title and My placement slides.</label></li>
+<li><label><input type="checkbox" data-draft-key="build-4">Oct 7 slide: copy your goal from <b>Integration Day 1</b>.</label></li>
+<li><label><input type="checkbox" data-draft-key="build-5">Nov 4 slide: copy 1–2 slides from your <b>Toolkit</b>.</label></li>
+<li><label><input type="checkbox" data-draft-key="build-6">Dec 2 slide: add your 3 skills and best résumé line.</label></li>
+</ul>
+<p class="small">Tip: the notes under each slide tell you what to say.</p>
 <p><a class="button light" href="/brooklin-coop/summative/my-co-op-story-template.pptx" download>No slides? Download them</a></p>
 <label class="done"><input type="checkbox" data-step="work" data-draft-key="step-work">Done</label>
 </section>
 
 <section class="step" id="exit">
 <h2><span class="n">8</span>Exit ticket</h2>
-<p>Open <b>Exit Ticket</b>. Answer 4. Click <b>Turn in</b>.</p>
+<p>Open <b>Exit Ticket</b> in Classroom. Answer 4:</p>
+<ol class="pts">
+<li>My best skill</li>
+<li>Is Co-op Desk up to date?</li>
+<li>What I finished today</li>
+<li>When I will ask about photos</li>
+</ol>
+<p>Click <b>Turn in</b> before you leave.</p>
 <label class="done"><input type="checkbox" data-step="exit" data-draft-key="step-exit">Done</label>
 </section>
 

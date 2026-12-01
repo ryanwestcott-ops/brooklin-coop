@@ -23,9 +23,12 @@ main{max-width:860px}
 .slides{width:100%;border-collapse:collapse;font-size:19px}
 .slides td{border-bottom:1px solid #e3e6e8;padding:8px 6px;vertical-align:top}
 .slides td:first-child{width:46px;font-weight:800;color:#00677c}
-.slides td:nth-child(2){font-weight:700;width:38%}
+.slides td:nth-child(2){font-weight:700;width:22%}
 .bubble{border:3px solid #111;border-radius:18px;padding:10px 16px;font-size:20px;margin:0 0 12px;max-width:560px}
-.no{font-size:19px;margin:0}
+.no{font-size:19px;margin:0 0 8px}
+.pts{font-size:19px;margin:0 0 12px;padding-left:24px}.pts li{margin:0 0 5px}
+.slides th{text-align:left;font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:#56585b;padding:6px;border-bottom:2px solid #d6d8db}
+.slides td:last-child{font-size:16px;color:#444}
 .marks{width:100%;border-collapse:collapse;font-size:19px}
 .marks td{border-bottom:1px solid #e3e6e8;padding:8px 6px}
 .marks td:first-child{font-weight:700;width:42%}
@@ -33,7 +36,9 @@ main{max-width:860px}
 .rubric th,.rubric td{border:1px solid #d6d8db;padding:7px 9px;text-align:left;vertical-align:top}
 .rubric th{background:#eef4f6}
 .table-scroll{overflow-x:auto}
-@media(max-width:640px){.dates{grid-template-columns:1fr}.block h2{font-size:25px}}
+@media(max-width:640px){.dates{grid-template-columns:1fr}.block h2{font-size:25px}
+.slides thead{display:none}.slides tr{display:grid;grid-template-columns:40px minmax(0,1fr);border-bottom:1px solid #e3e6e8;padding:6px 0}
+.slides td{border:0;padding:1px 6px;width:auto!important}.slides td:nth-child(n+3){grid-column:2}.slides td:empty{display:none}}
 </style>
 </head>
 <body>
@@ -55,43 +60,67 @@ main{max-width:860px}
 </div>
 <p><a class="button" href="https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all" target="_blank" rel="noopener">Open Classroom ↗</a> <a class="button light" href="my-co-op-story-template.pptx" download>Download slides</a></p>
 
+<section class="block" id="what">
+<h2>What you make</h2>
+<ol class="pts">
+<li><b>What I learned:</b> my placement and 2 skills, with proof</li>
+<li><b>Integration days:</b> one slide each for Oct 7, Nov 4 and Dec 2</li>
+<li><b>What’s next:</b> my next step, and advice for next year</li>
+</ol>
+<p class="small">You already have most of it: your Co-op Desk logs and your work in Classroom.</p>
+</section>
+
 <section class="block" id="steps">
 <h2>Steps</h2>
 <ul class="checks">
-<li><label><input type="checkbox">Fill in every slide</label></li>
+<li><label><input type="checkbox">Open your slides in Classroom</label></li>
+<li><label><input type="checkbox">Fill in every slide (grey text tells you what)</label></li>
 <li><label><input type="checkbox">Get photos of your work (ask first)</label></li>
-<li><label><input type="checkbox">Practise: 5–7 minutes</label></li>
+<li><label><input type="checkbox">Practise out loud: 5–7 minutes</label></li>
 <li><label><input type="checkbox">Turn in by Tue, Jan 12</label></li>
 </ul>
 </section>
 
 <section class="block classroom-assignment" id="slides">
 <h2>Your slides</h2>
+<p class="small">The numbers match your slides. About 30–45 seconds each.</p>
 <table class="slides">
-<tr><td>1</td><td>Title</td><td>Name, workplace, hours</td></tr>
-<tr><td>2</td><td>My placement</td><td>What you do there</td></tr>
-<tr><td>4</td><td>Skill 1</td><td>Skill + proof</td></tr>
-<tr><td>5</td><td>Skill 2</td><td>Skill + proof</td></tr>
-<tr><td>6</td><td>Then vs. now</td><td>How you grew</td></tr>
-<tr><td>8</td><td>Oct 7</td><td>Your goal</td></tr>
-<tr><td>9</td><td>Nov 4</td><td>1–2 toolkit slides</td></tr>
-<tr><td>10</td><td>Dec 2</td><td>Your 3 skills</td></tr>
-<tr><td>12</td><td>Next step</td><td>What you will do next</td></tr>
-<tr><td>13</td><td>Advice</td><td>Tips + thank you</td></tr>
-<tr><td>14</td><td>Questions</td><td>Ask for questions</td></tr>
+<thead><tr><th>#</th><th>Slide</th><th>Put on it</th><th>Find it in</th></tr></thead>
+<tr><td>1</td><td>Title</td><td>Name, workplace, job, hours</td><td>Co-op Desk</td></tr>
+<tr><td>2</td><td>My placement</td><td>What the place does. What you do.</td><td>Your logs</td></tr>
+<tr><td>4</td><td>Skill 1</td><td>The skill + your proof</td><td>Logs, photos, supervisor</td></tr>
+<tr><td>5</td><td>Skill 2</td><td>A different skill + proof</td><td>Logs, photos, supervisor</td></tr>
+<tr><td>6</td><td>Then vs. now</td><td>First week vs. now</td><td>First and newest logs</td></tr>
+<tr><td>8</td><td>Oct 7</td><td>Your goal. What happened.</td><td>Classroom: Integration Day 1</td></tr>
+<tr><td>9</td><td>Nov 4</td><td>1–2 toolkit slides</td><td>Classroom: Integration Day 2</td></tr>
+<tr><td>10</td><td>Dec 2</td><td>Your 3 skills + résumé line</td><td>Classroom: Dec 2 workbook</td></tr>
+<tr><td>12</td><td>Next step</td><td>A job, course or program</td><td>Your ikigai (Nov 4)</td></tr>
+<tr><td>13</td><td>Advice</td><td>2–3 tips + thank you</td><td></td></tr>
+<tr><td>14</td><td>Questions</td><td>“Any questions?”</td><td></td></tr>
 </table>
+<p class="small">Slides 3, 7 and 11 just start each part. Keep them or delete them.</p>
 </section>
 
 <section class="block" id="evidence">
-<h2>Photos: ask first</h2>
+<h2>Proof and photos</h2>
+<p class="no"><b>Good proof:</b></p>
+<ul class="pts">
+<li>A photo of something <b>you</b> made, fixed or set up</li>
+<li>What your supervisor said about you</li>
+<li>Your logs: a task you once needed help with, now do alone</li>
+</ul>
+<p class="no"><b>Ask first, by Fri, Dec 18:</b></p>
 <div class="bubble">“Can I take a photo of my work for school? No people in it.”</div>
 <p class="no"><b>No</b> people. <b>No</b> names. <b>No</b> private papers.</p>
+<p class="small">No photos allowed? Use a picture from the internet, or draw it.</p>
 </section>
 
 <section class="block" id="checklist">
 <h2>Before you turn in</h2>
 <ul class="checks">
 <li><label><input type="checkbox">A picture on every slide</label></li>
+<li><label><input type="checkbox">Proof on both skill slides</label></li>
+<li><label><input type="checkbox">A slide for Oct 7, Nov 4 and Dec 2</label></li>
 <li><label><input type="checkbox">Grey text deleted</label></li>
 <li><label><input type="checkbox">No names. No faces without OK.</label></li>
 <li><label><input type="checkbox">Practised: 5–7 minutes</label></li>
