@@ -12,6 +12,7 @@ The day has two halves. **Part 1 (first period)** is the lesson: Skills for Succ
 - **Board view for the projector:** add `?board` to the page address. All steps show in large type; tap one to mark it "Right now".
 - **Direct links (optional):** paste each post's Classroom link into `LINKS` at the top of the script in `index.html` (workbook, slides, exit). Left empty, the buttons open the Classwork page.
 - **The Docs match the page:** Dec 2 Workbook (D1–D4 with X-boxes and "At work I…" starters, 2 pages) and Dec 2 Exit Ticket (1 page).
+- **The My Co-op Story page (`/summative/`) works the same way:** 11 steps from "Open my slides" to "Turn in", the three dates and a countdown at the top, marks and the full rubric on the last screen, and its own `?board` view. Paste the summative post's link into `LINKS.slides` in that page's script to make its Classroom buttons open the assignment directly.
 - **Print package:** `print-package.pdf`, 10 pages, double-sided. Page 1 says which pages go to whom.
 - Two independent reviews (student walkthrough; reading level and focus) shaped this version.
 

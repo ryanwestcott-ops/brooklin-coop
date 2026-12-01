@@ -386,6 +386,7 @@ details.help[open]{padding-bottom:14px}
   document.getElementById("missed").hidden = !isLater || board;
 
   render(false);
+  if (!board) requestAnimationFrame(() => window.scrollTo(0, 0));
 })();
 </script>
 <noscript><p style="text-align:center">Do the steps from top to bottom.</p></noscript>
