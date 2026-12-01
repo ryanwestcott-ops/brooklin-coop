@@ -11,7 +11,7 @@
 .lesson{min-width:0}
 .slides{counter-reset:slide;list-style:none;padding:0!important;margin:12px 0 0}
 .slides li{display:grid;grid-template-columns:44px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid #d6d8db;margin:0!important}
-.slides li::before{counter-increment:slide;content:counter(slide);font-family:Manrope,sans-serif;font-weight:800;font-size:18px;color:#00677c;background:#e9f7fb;border-radius:50%;width:36px;height:36px;display:grid;place-items:center}
+.slides li::before{content:attr(data-n);font-family:Manrope,sans-serif;font-weight:800;font-size:18px;color:#00677c;background:#e9f7fb;border-radius:50%;width:36px;height:36px;display:grid;place-items:center}
 .slides strong{display:block;font-size:18px}
 .slides .say{display:block}
 .slides .find{display:block;font-size:15px;color:#56585b;margin-top:4px}
@@ -126,29 +126,29 @@
 <h2>Slide by slide.</h2>
 <div class="do"><h3>Do this</h3>
 <ol>
-<li>Go through your slides in this order.</li>
+<li>Go through your slides in order. The numbers here match your slides.</li>
 <li>Put what it says on each one. “Find it in” tells you where to look.</li>
 <li>Talk for about 30–45 seconds per slide.</li>
 </ol>
 </div>
 <ol class="slides">
 <li class="part">Start</li>
-<li><div><strong>Title: My Co-op Story</strong><span class="say">Your name, the type of workplace, your job, and about how many hours you did.</span><span class="find">Find it in: Co-op Desk (hours).</span></div></li>
-<li><div><strong>My placement</strong><span class="say">What the workplace does. What your job is. What a normal day looks like.</span><span class="find">Find it in: your Day 2 placement research and your logs.</span></div></li>
+<li data-n="1"><div><strong>Title: My Co-op Story</strong><span class="say">Your name, the type of workplace, your job, and about how many hours you did.</span><span class="find">Find it in: Co-op Desk (hours).</span></div></li>
+<li data-n="2"><div><strong>My placement</strong><span class="say">What the workplace does. What your job is. What a normal day looks like.</span><span class="find">Find it in: your Day 2 placement research and your logs.</span></div></li>
 <li class="part">Part 1 · What I learned</li>
-<li><div><strong>Skill 1</strong><span class="say">What the skill is. Why it matters there. How you learned it. How good you are at it now. Show your proof.</span><span class="find">Find it in: your logs, photos of your work, supervisor feedback.</span></div></li>
-<li><div><strong>Skill 2</strong><span class="say">Same as Skill 1, with a different skill. (Add a Skill 3 slide if you have time.)</span><span class="find">Find it in: the same places.</span></div></li>
-<li><div><strong>Then vs. now</strong><span class="say">Your first week compared with now. What can you do on your own now? What are you trusted with? What changed in you?</span><span class="find">Find it in: your first logs compared with your newest logs.</span></div></li>
+<li data-n="4"><div><strong>Skill 1</strong><span class="say">What the skill is. Why it matters there. How you learned it. How good you are at it now. Show your proof.</span><span class="find">Find it in: your logs, photos of your work, supervisor feedback.</span></div></li>
+<li data-n="5"><div><strong>Skill 2</strong><span class="say">Same as Skill 1, with a different skill. (Add a Skill 3 slide if you have time.)</span><span class="find">Find it in: the same places.</span></div></li>
+<li data-n="6"><div><strong>Then vs. now</strong><span class="say">Your first week compared with now. What can you do on your own now? What are you trusted with? What changed in you?</span><span class="find">Find it in: your first logs compared with your newest logs.</span></div></li>
 <li class="part">Part 2 · Integration days</li>
-<li><div><strong>October 7 · My goal</strong><span class="say">The goal you set. What you did and what happened. What you learned. (It’s OK if the goal didn’t work out. Say what you learned.)</span><span class="find">Find it in: Classroom, <em>Integration Day 1 — Placement Reflection &amp; Next Goal</em>.</span></div></li>
-<li><div><strong>November 4 · Well-being</strong><span class="say">Copy in 1–2 slides from your toolkit. Add one line: what still works for you? Only share what you are comfortable sharing.</span><span class="find">Find it in: Classroom, <em>Integration Day 2 — My Mental Health Toolkit</em>. (Right-click a slide → Copy, then paste.)</span></div></li>
-<li><div><strong>December 2 · Skills for Success</strong><span class="say">Your top 3 skills with proof, the skill you want to get better at, your best résumé bullet, and who you will ask to be a reference.</span><span class="find">Find it in: Classroom, <em>Integration Day 3 — Skills for Success Workbook</em> (D1–D4).</span></div></li>
+<li data-n="8"><div><strong>October 7 · My goal</strong><span class="say">The goal you set. What you did and what happened. What you learned. (It’s OK if the goal didn’t work out. Say what you learned.)</span><span class="find">Find it in: Classroom, <em>Integration Day 1 — Placement Reflection &amp; Next Goal</em>.</span></div></li>
+<li data-n="9"><div><strong>November 4 · Well-being</strong><span class="say">Copy in 1–2 slides from your toolkit. Add one line: what still works for you? Only share what you are comfortable sharing.</span><span class="find">Find it in: Classroom, <em>Integration Day 2 — My Mental Health Toolkit</em>. (Right-click a slide → Copy, then paste.)</span></div></li>
+<li data-n="10"><div><strong>December 2 · Skills for Success</strong><span class="say">Your top 3 skills with proof, the skill you want to get better at, your best résumé bullet, and who you will ask to be a reference.</span><span class="find">Find it in: Classroom, <em>Integration Day 3 — Skills for Success Workbook</em> (D1–D4).</span></div></li>
 <li class="part">Part 3 · What’s next</li>
-<li><div><strong>My next step</strong><span class="say">A course, program, apprenticeship, job or career you want to try. Did co-op change your plan? What is one step you will take in the next 3 months?</span><span class="find">Find it in: your ikigai from November 4.</span></div></li>
-<li><div><strong>Advice and thanks</strong><span class="say">2 or 3 tips for next year’s co-op students. Thank your placement. Say their job or type of workplace, not their name.</span></div></li>
-<li><div><strong>Thank you / questions</strong><span class="say">Ask the class if they have 1 or 2 questions.</span></div></li>
+<li data-n="12"><div><strong>My next step</strong><span class="say">A course, program, apprenticeship, job or career you want to try. Did co-op change your plan? What is one step you will take in the next 3 months?</span><span class="find">Find it in: your ikigai from November 4.</span></div></li>
+<li data-n="13"><div><strong>Advice and thanks</strong><span class="say">2 or 3 tips for next year’s co-op students. Thank your placement. Say their job or type of workplace, not their name.</span></div></li>
+<li data-n="14"><div><strong>Thank you / questions</strong><span class="say">Ask the class if they have 1 or 2 questions.</span></div></li>
 </ol>
-<p class="small">The template also has “section divider” slides between the parts. You can keep them or delete them.</p>
+<p class="small">The numbers match the slide numbers in your template. Slides 3, 7 and 11 are “section divider” slides between the parts. You can keep them or delete them.</p>
 </section>
 
 <section id="evidence">
