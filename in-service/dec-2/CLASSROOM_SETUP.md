@@ -21,6 +21,10 @@ The lesson page, `workbook.docx` and `exit-ticket.docx` were rewritten for stude
 
 **If you already made the Google Docs on November 18, replace them:** upload the new `workbook.docx` and `exit-ticket.docx`, choose **File → Save as Google Docs**, and attach the new versions to posts 1 and 3. Do this before you post or schedule them. Classroom gives each student a copy of whatever file is attached when the post goes out.
 
+## Print package
+
+`print-package.pdf` (12 pages, print double-sided) has a print guide for you, then: Today step-by-step + Skills and résumé helper (every student), the workbook and exit ticket (spares), and the summative instructions and rubric (every student). Page 1 says which pages are which.
+
 ## Before class: make the templates
 
 1. Upload `workbook.docx` and `exit-ticket.docx` (this folder) and `summative/summative-instructions.docx` to Drive. Open each one and choose **File → Save as Google Docs**.
