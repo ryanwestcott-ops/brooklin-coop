@@ -1,10 +1,10 @@
-# Classroom assignment: Co-op Summative — My Co-op Story
+# Classroom assignment: My Co-op Story
 
 Copy each field below into a new Classroom assignment (**Classwork → Create → Assignment**).
 
 | Field | Value |
 |---|---|
-| **Title** | Co-op Summative — My Co-op Story |
+| **Title** | My Co-op Story |
 | **Points** | 40 |
 | **Due** | Tuesday, January 12, 2027, 11:59 PM |
 | **Topic** | Summative (create it if it doesn't exist) |

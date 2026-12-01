@@ -6,24 +6,14 @@ Course Classwork: https://classroom.google.com/w/ODU1MDg5MjkzNjIz/t/all
 
 The day has two halves. **Part 1 (first period)** is the lesson: Skills for Success, résumé bullets and references. **Part 2 (second period)** launches the summative and gives students work time.
 
-## Updated December 1: plain-language version
+## How the day works (updated December 1, evening)
 
-The lesson page, `workbook.docx` and `exit-ticket.docx` were rewritten for students who find reading hard:
-
-- A **Today, step by step** list at the top of the page, and a yellow **Do this** box at the start of every step.
-- One place to write: the Google Doc. The website answer boxes are now a backup inside **No Google Doc?** dropdowns.
-- A **Words you will see today** list (integration day, Skills for Success, evidence, résumé, reference, summative).
-- The workbook has a skill/proof table for D1, sentence starters for D2, labelled rows for D3 (title line + bullets) and D4 (who, when, what I'll say).
-- The exit ticket uses X-boxes for questions 2 and 3, and separate rows for question 4. It fits on one page.
-- Work time names the Oct 7 and Nov 4 Classroom assignments so students can find their goal and toolkit.
-- The supervisor deadline is **Friday, December 18** everywhere (the last placement day before the break).
-- The summative page and instructions Doc were rewritten the same way. Slides are due **Tuesday, January 12** everywhere students see it.
-
-**If you already made the Google Docs on November 18, replace them:** upload the new `workbook.docx` and `exit-ticket.docx`, choose **File → Save as Google Docs**, and attach the new versions to posts 1 and 3. Do this before you post or schedule them. Classroom gives each student a copy of whatever file is attached when the post goes out.
-
-## Print package
-
-`print-package.pdf` (10 pages, print double-sided): print guide, TODAY + 9 SKILLS sheet (every student), workbook and exit ticket (spares), My Co-op Story sheet (every student). Page 1 says which pages are which.
+- **The lesson page is step by step.** Students see one step at a time (10 steps plus a break and a Done screen), with a bar showing "Step 3 of 10" and the browser tab saying the same. Their place is saved on that device. Links reuse one Classroom tab and one Co-op Desk tab.
+- **Board view for the projector:** add `?board` to the page address. All steps show in large type; tap one to mark it "Right now".
+- **Direct links (optional):** paste each post's Classroom link into `LINKS` at the top of the script in `index.html` (workbook, slides, exit). Left empty, the buttons open the Classwork page.
+- **The Docs match the page:** Dec 2 Workbook (D1–D4 with X-boxes and "At work I…" starters, 2 pages) and Dec 2 Exit Ticket (1 page).
+- **Print package:** `print-package.pdf`, 10 pages, double-sided. Page 1 says which pages go to whom.
+- Two independent reviews (student walkthrough; reading level and focus) shaped this version.
 
 ## Before class: make the templates
 
@@ -31,38 +21,35 @@ The lesson page, `workbook.docx` and `exit-ticket.docx` were rewritten for stude
 2. Upload `summative/my-co-op-story-template.pptx` to Drive and open it with Google Slides (**File → Save as Google Slides**). This becomes the summative template.
 3. Create the three posts below under a topic such as **Integration Day 3** (and a **Summative** topic for post 2).
 
-## Post 1: Integration Day 3 — Skills for Success Workbook
+## Post 1: Dec 2 Workbook
 
 Attach: the workbook Google Doc with **Make a copy for each student**.
 
-> Write all your answers in this Doc. Follow steps 3, 4 and 5 on the lesson page.
-> D1: your top 3 skills and what you did for each. D2: one skill to get better at. D3: your résumé title line and 2–3 bullets. D4: your reference plan.
-> Click Turn in when you finish. You need D1 and D3 for your final presentation.
+> Do D1, D2, D3 and D4. Click Turn in.
 > Lesson: https://ryanwestcott-ops.github.io/brooklin-coop/in-service/dec-2/
 
-## Post 2: Co-op Summative — My Co-op Story
+## Post 2: My Co-op Story
 
 Full paste-ready version (title, points, due date, instructions, attachments): `summative/CLASSROOM_ASSIGNMENT.md`.
 
 Attach: the Slides template with **Make a copy for each student**, and the instructions Doc as **Students can view**. Points: 40. **Due: Tuesday, January 12, 2027, 11:59 PM** (the day before the January 13 in-service).
 
-> Create a 5–7 minute presentation telling your co-op story. Part 1, demonstration of learning: your placement, two skills with evidence, then vs. now. Part 2, integration days: your October 7 goal, 1–2 slides from your November 4 Mental Health Toolkit, and your December 2 Skills for Success. Part 3, looking ahead: your next step and advice for next year's students.
-> Use the attached template; the speaker notes have tips for each slide. Ask your supervisor about photos of your own work before Friday, December 18. No people or private information without permission.
-> Turn in your slides by Tuesday, January 12 at 11:59 p.m. You will present on Wednesday, January 13 in the BHS library. Instructions and rubric are attached and online: https://ryanwestcott-ops.github.io/brooklin-coop/summative/
+> Make a 5–7 minute talk with slides.
+> 1. Fill in every slide.
+> 2. Ask about photos by Fri, Dec 18.
+> 3. Turn in by Tue, Jan 12.
+> 4. Present Wed, Jan 13.
 
-## Post 3: Integration Day 3 — Exit Ticket
+## Post 3: Dec 2 Exit Ticket
 
 Attach: the exit ticket Google Doc with **Make a copy for each student**.
 
-> Do this LAST. Answer the 4 questions in this Doc. Click Turn in before you leave.
-> Lesson: https://ryanwestcott-ops.github.io/brooklin-coop/in-service/dec-2/#exit
+> Answer 4 questions. Click Turn in.
 
 ## Timing (150 minutes)
 
-**Part 1:** 10 start + 10 hours/logs + 25 Skills for Success + 20 résumé and references + 10 peer check and submit. | passing break |
-**Part 2:** 15 summative walkthrough + 50 work time + 10 exit.
-
-Walkthrough suggestion (15 minutes): show the summative page; open the template and point out the three parts and the speaker notes; read the rubric categories; stress evidence and privacy (ask the supervisor before December 18); show how to copy slides from the Nov 4 toolkit deck into the new deck (right-click the slide → Copy, then paste into the summative deck).
+**Part 1 (steps 1–7):** hours 10 · open Workbook 5 · D1 20 · D2 5 · D3 15 · D4 5 · check and turn in 10. | passing break |
+**Part 2 (steps 8–10):** your walkthrough 15 · slides 1, 2 and 10: 45 · exit ticket 10.
 
 ## Summative design notes
 
