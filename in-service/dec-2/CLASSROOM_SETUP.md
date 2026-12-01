@@ -23,7 +23,7 @@ The lesson page, `workbook.docx` and `exit-ticket.docx` were rewritten for stude
 
 ## Print package
 
-`print-package.pdf` (12 pages, print double-sided) has a print guide for you, then: Today step-by-step + Skills and résumé helper (every student), the workbook and exit ticket (spares), and the summative instructions and rubric (every student). Page 1 says which pages are which.
+`print-package.pdf` (10 pages, print double-sided): print guide, TODAY + 9 SKILLS sheet (every student), workbook and exit ticket (spares), My Co-op Story sheet (every student). Page 1 says which pages are which.
 
 ## Before class: make the templates
 
