@@ -35,7 +35,7 @@ Full paste-ready version (title, points, due date, instructions, attachments): `
 
 Attach: the Slides template with **Make a copy for each student**, and the instructions Doc as **Students can view**. Points: 40. **Due: Tuesday, January 12, 2027, 11:59 PM** (the day before the January 13 in-service).
 
-> Make a 5–7 minute talk with slides.
+> Make a 6–8 minute talk with slides. Part 4 (slides 14–17) is your demonstration of learning: show us one skill from your placement.
 > 1. Fill in every slide.
 > 2. Ask about photos by Fri, Dec 18.
 > 3. Turn in by Tue, Jan 12.
@@ -54,13 +54,13 @@ Attach: the exit ticket Google Doc with **Make a copy for each student**.
 
 ## Summative design notes
 
-- **Structure (14 slides in the template, ~11 content):** title, placement, Skill 1, Skill 2, then vs. now, Oct 7 goal, Nov 4 toolkit highlight, Dec 2 Skills for Success, next step, advice and thanks, then a closing slide. The section dividers are optional.
+- **Structure (18 slides in the template, ~14 content):** title, placement, Skill 1, Skill 2, then vs. now, Oct 7 goal, Nov 4 toolkit highlight, Dec 2 Skills for Success, next step, advice and thanks, then Part 4, the demonstration of learning (the skill, how to do it, watch me do it; added Dec 2), then a closing slide. The section dividers are optional.
 - **Demonstration of learning:** two skills with evidence (photos of the student's own work with permission, checklists, supervisor feedback, Co-op Desk logs, before/after) plus a growth slide.
 - **Toolkit:** students copy 1–2 favourite toolkit slides and add an update, per your choice. The full toolkit was already marked on Nov 4.
 - **Rubric:** four Achievement Chart categories (K/U, Thinking, Communication, Application), each /10, total /40. Levels use the usual 10-point bands (L4 8–10, L3 7, L2 6, L1 5). Weighting within the final 30% is yours to set. The page says "your teacher sets how this summative counts".
 - **Alternative arrangement:** the page tells students who find whole-class presenting a barrier to talk to you early (small group or recorded).
 - **Ministry alignment:** the curriculum website could not be reached from the build environment, so no expectation codes are cited. Add them to the instructions Doc if your course outline uses them.
-- **Time check:** 5–7 minutes per student plus changeover is roughly 8 minutes each, so about 9 presentations fit in one 75-minute period. For a larger class, plan both periods on January 13, or use small-group rounds.
+- **Time check:** 6–8 minutes per student (demo included) plus changeover is roughly 9 minutes each, so about 8 presentations fit in one 75-minute period. For a larger class, plan both periods on January 13, or use small-group rounds.
 
 ## Teacher notes
 

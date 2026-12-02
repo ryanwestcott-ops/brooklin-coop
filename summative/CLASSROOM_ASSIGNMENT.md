@@ -12,11 +12,16 @@ Copy each field below into a new Classroom assignment (**Classwork → Create �
 
 ## Instructions (paste as is)
 
-> Make a 5–7 minute talk with slides.
+> Make a 6–8 minute talk with slides. Part 4 (slides 14–17) is your demonstration of learning: show us one skill from your placement.
 > 1. Fill in every slide.
-> 2. Ask about photos by Fri, Dec 18.
+> 2. By Fri, Dec 18: ask about photos, and tell me the skill you will show.
 > 3. Turn in by Tue, Jan 12.
 > 4. Present Wed, Jan 13.
+> Steps and rubric: https://ryanwestcott-ops.github.io/brooklin-coop/summative/
+
+## Demonstration of learning (added Dec 2)
+
+Each student shows one skill from their placement in Part 4 of the slides (14 divider, 15 the skill, 16 how to do it, 17 watch me do it): live in class (small, safe materials), a 1–2 minute video (supervisor OK, no other people), or 4–6 step photos. They name the skill by Fri, Dec 18 in a private comment on My Co-op Story. It is marked inside the /40 rubric, not as a separate grade. A Classroom material, "Demonstration of Learning: show one skill", in the Final Project topic explains it to students.
 
 ## Attachments
 
@@ -25,9 +30,9 @@ Copy each field below into a new Classroom assignment (**Classwork → Create �
 
 To make the Google versions yourself, upload each file to Drive and choose **File → Save as Google Docs** (or **Save as Google Slides**).
 
-## Rubric (optional)
+## Rubric (attached in Classroom, Dec 2)
 
-To attach the rubric in Classroom, choose **Rubric → Create rubric** and add four criteria, each with these levels: 10 / 7 / 6 / 5 points, named Level 4 / Level 3 / Level 2 / Level 1. Copy the descriptions from the table on the summative page.
+The Classroom assignment has a rubric: four criteria, each with levels 10 / 7 / 6 / 5 points (Level 4 / 3 / 2 / 1), total 40. Each criterion includes the demonstration. The descriptions match the table on the summative page.
 
 - Knowledge & Understanding
 - Thinking & Investigation
